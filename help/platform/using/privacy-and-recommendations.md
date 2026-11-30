@@ -61,10 +61,10 @@ Adobe Campaign 是一款強大的工具，用於收集和處理包括個人資�
 
 以下是Campaign v7和v8的常見隱私權主題。 這些記錄在Campaign v8檔案中：
 
-* [隱私權管理](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#privacy-management){target="_blank"}：法規（GDPR、CCPA、PDPA、LGPD、CASL、VCDPA和CPA）、存取許可權和被遺忘的權利、同意管理、資料保留和許可權管理。
-* [個人資料和角色](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#personal-data){target="_blank"}：資料控制方、資料處理方和資料主體角色。
+* [隱私權管理](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/privacy/security#privacy-management){target="_blank"}：法規（GDPR、CCPA、PDPA、LGPD、CASL、VCDPA和CPA）、存取許可權和被遺忘的權利、同意管理、資料保留和許可權管理。
+* [個人資料和角色](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/privacy/security#personal-data){target="_blank"}：資料控制方、資料處理方和資料主體角色。
 * [選擇退出個人資訊銷售(CCPA)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/privacy-ccpa){target="_blank"}：儲存並追蹤選擇退出個人資料銷售的情形。
-* [追蹤功能](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#tracking-capabilities){target="_blank"}： Cookie、訊息追蹤和網頁追蹤。
+* [追蹤功能](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/privacy/security#tracking-capabilities){target="_blank"}： Cookie、訊息追蹤和網頁追蹤。
 
 ## Campaign v7的隱私權 {#v7-documentation}
 
