@@ -121,7 +121,7 @@ pg_dump mydatabase > mydatabase.sql
 >
 >套件匯出中要匯出的行數為1000行。 如果選項數或外部帳戶數超過1000，您必須執行數個匯出。
 > 
->如需詳細資訊，請參閱[本節](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages#export-packages){target="_blank"} （Campaign v8檔案）。
+>如需詳細資訊，請參閱[本節](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/developer/packages#export-packages){target="_blank"} （Campaign v8檔案）。
 
 >[!NOTE]
 >

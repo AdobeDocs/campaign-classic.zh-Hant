@@ -54,9 +54,9 @@ ht-degree: 23%
 
 >[!NOTE]
 >
->作為從Campaign v7轉變到v8的一部分，Campaign Classic檔案集已簡化並重新組織。 Campaign v8檔案集中現在提供常見功能。 若要瞭解如何匯出、匯入及管理資料套件，以及組織它們的最佳實務，請參閱[使用資料套件](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages){target="_blank"} （Campaign v8檔案）。
+>作為從Campaign v7轉變到v8的一部分，Campaign Classic檔案集已簡化並重新組織。 Campaign v8檔案集中現在提供常見功能。 若要瞭解如何匯出、匯入及管理資料套件，以及組織它們的最佳實務，請參閱[使用資料套件](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/developer/packages){target="_blank"} （Campaign v8檔案）。
 >
->[![影像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages){target="_blank"}
+>[![影像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/developer/packages){target="_blank"}
 
 ## 安裝內建套件 {#installing-a-standard-package}
 
