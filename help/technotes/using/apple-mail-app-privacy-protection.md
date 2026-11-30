@@ -95,7 +95,7 @@ Apple的新功能是未來產業在電子郵件隱私保護方面的面貌。 �
 
 * **[!UICONTROL Operating Systems]**&#x200B;報告
 
-  若要識別每個作業系統和每個版本的訪客比例，請使用此報表。 [閱讀更多](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#operating-systems){target="_blank"} (Campaign v8 文件)。
+  若要識別每個作業系統和每個版本的訪客比例，請使用此報表。 [閱讀更多](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#operating-systems){target="_blank"} (Campaign v8 文件)。
 
   您可以檢視每個作業系統相對於訪客總數的訪客劃分。
 
@@ -107,7 +107,7 @@ Apple的新功能是未來產業在電子郵件隱私保護方面的面貌。 �
 
 * **[!UICONTROL Breakdown of opens]**&#x200B;報告
 
-  若要識別每個作業系統的電子郵件開啟比例，請使用此報表。 [閱讀更多](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#breakdown-of-opens){target="_blank"} (Campaign v8 文件)。
+  若要識別每個作業系統的電子郵件開啟比例，請使用此報表。 [閱讀更多](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#breakdown-of-opens){target="_blank"} (Campaign v8 文件)。
 
   ![](../../reporting/using/assets/dlv_useragent_report.png)
 
@@ -127,7 +127,7 @@ Apple的新功能是未來產業在電子郵件隱私保護方面的面貌。 �
 
   ![](assets/identify-email-open-tracking-2.png)
 
-* 您可以使用預先定義的篩選器。 請參閱[Campaign v8檔案](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/designing-queries/create-a-filter.html){target="_blank"}。
+* 您可以使用預先定義的篩選器。 請參閱[Campaign v8檔案](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/designing-queries/create-a-filter.html?lang=zh-Hant){target="_blank"}。
 
   ![](assets/identify-email-open-tracking-3.png)
 
@@ -172,7 +172,7 @@ Apple的新功能是未來產業在電子郵件隱私保護方面的面貌。 �
 >
 >我們強烈建議您在非生產環境中測試及驗證此套件。
 
-下載[範例套件](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml)並安裝。 [深入瞭解](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages#import-packages){target="_blank"} （Campaign v8檔案）。
+下載[範例套件](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml)並安裝。 [深入瞭解](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/developer/packages#import-packages){target="_blank"} （Campaign v8檔案）。
 
 安裝套件後，您可以從包含執行個體中現成技術工作流程的資料夾存取工作流程：
 

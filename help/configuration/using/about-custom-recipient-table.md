@@ -47,11 +47,11 @@ Adobe Campaign提供內建的收件者表格，內建函式和程式可連結至
 >
 >作為從Campaign v7轉變到v8的一部分，Campaign Classic檔案集已簡化並重新組織。 Campaign v8檔案集中現在提供常見功能。 此頁面列出說明如何使用自訂收件者表格的頁面。
 >
->[![影像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"}
+>[![影像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"}
 
 ## 在Campaign v8檔案中使用自訂收件者表格 {#v8-documentation}
 
-* [使用自訂收件者表格](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"} （Campaign v8檔案）：原則、優點、建議和限制。
+* [使用自訂收件者表格](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"} （Campaign v8檔案）：原則、優點、建議和限制。
 * [結構描述特性](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/schema-characteristics){target="_blank"} （Campaign v8檔案）：自訂收件者表格所需的結構描述。
 * [目標對應](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"} （Campaign v8檔案）：建立連結至自訂表格和目標對應的結構描述。
 * [設定介面](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/configuring-the-interface){target="_blank"} （Campaign v8檔案）：設定主控台以使用自訂表格。

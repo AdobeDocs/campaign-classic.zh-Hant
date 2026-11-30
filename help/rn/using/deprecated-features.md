@@ -129,7 +129,7 @@ Adobe 持續評估產品功能，尋找應以更現代的替代方式來取代�
   <tr>
   <td>OAuth 驗證（OAuth 和 JWT）<br></td>
   <td><p> 原本根據 OAuth 驗證設定以存取管道的的觸發程序整合驗證，現已變更並移至 Adobe I/O。此驗證模式已在 Campaign 20.3 版本棄用。<p>
-  <p>如果您使用觸發器整合，請在此頁面</a>中瞭解如何調整實施<a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-triggers" target="_blank"> （Campaign v8檔案）。</p> 
+  <p>如果您使用觸發器整合，請在此頁面</a>中瞭解如何調整實施<a href="https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/connect/ac-triggers" target="_blank"> （Campaign v8檔案）。</p> 
   <p>如需與 OAuth 驗證折舊相關的資訊，請參閱第 <a href="https://github.com/AdobeDocs/analytics-1.4-apis/blob/master/docs/APIEOL.md"> 頁</a></p> 
   <!--p><em>Target removal date: October 20, 2021. Hosted environments benefit from an extension until May 25, 2022. </em></p-->
   </td>

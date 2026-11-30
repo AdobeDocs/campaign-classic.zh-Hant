@@ -48,4 +48,4 @@ ht-degree: 4%
 ## 在Campaign v8檔案中輸入表單 {#v8-documentation}
 
 * [編輯表單](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"} （Campaign v8檔案）：表單型別、影像、建立簡單或多頁表單、修改工廠表單及驗證表單。
-* [輸入表單](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"} （Campaign v8檔案）：輸入表單的結構、格式、容器和控制項。
+* [輸入表單](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"} （Campaign v8檔案）：輸入表單的結構、格式、容器和控制項。
