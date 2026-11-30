@@ -41,7 +41,7 @@ topic_v2:
     internal-label: Security
   - id: df401a2a-327d-468c-a5e4-b7b7ccd071a0
     internal-label: Data integration
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
+source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
 workflow-type: tm+mt
 source-wordcount: '1557'
 ht-degree: 2%
@@ -66,7 +66,7 @@ ht-degree: 2%
 * **MID/RT** — 在Adobe雲端上託管的訊息執行伺服器（MID用於批次行銷活動，而RT用於即時單一訊息）
 * **年度升級方案** — 此方案提供改善的安全性、改善的支援、增強的維護與穩定性。 它也會讓日後的升級更容易，並可讓您存取Campaign中的新功能。  [了解更多資訊](../../rn/using/rn-overview.md#yearly-upgrade)。
 * **AWS** - Amazon Web Services （Amazon公用雲端）
-* **SFTP** — 安全檔案傳輸通訊協定。 [了解更多資訊](../../platform/using/sftp-server-usage.md)。
+* **SFTP** — 安全檔案傳輸通訊協定。 [了解更多資訊](../../platform/using/import-and-export-data.md)。
 
 
 >[!NOTE]

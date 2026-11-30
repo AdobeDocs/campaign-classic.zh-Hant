@@ -43,10 +43,10 @@ topic_v2:
     internal-label: Security
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
+source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
 workflow-type: tm+mt
-source-wordcount: '1813'
-ht-degree: 97%
+source-wordcount: '1846'
+ht-degree: 95%
 ---
 # 已棄用及已移除的功能 {#deprecated-and-removed-features}
 
@@ -129,7 +129,7 @@ Adobe 持續評估產品功能，尋找應以更現代的替代方式來取代�
   <tr>
   <td>OAuth 驗證（OAuth 和 JWT）<br></td>
   <td><p> 原本根據 OAuth 驗證設定以存取管道的的觸發程序整合驗證，現已變更並移至 Adobe I/O。此驗證模式已在 Campaign 20.3 版本棄用。<p>
-  <p>如果您使用觸發器整合，請在<a href="../../integrations/using/about-triggers.md#implement">此頁面</a>瞭解如何調整實施。</p> 
+  <p>如果您使用觸發器整合，請在此頁面</a>中瞭解如何調整實施<a href="https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/connect/ac-triggers" target="_blank"> （Campaign v8檔案）。</p> 
   <p>如需與 OAuth 驗證折舊相關的資訊，請參閱第 <a href="https://github.com/AdobeDocs/analytics-1.4-apis/blob/master/docs/APIEOL.md"> 頁</a></p> 
   <!--p><em>Target removal date: October 20, 2021. Hosted environments benefit from an extension until May 25, 2022. </em></p-->
   </td>
@@ -143,7 +143,7 @@ Adobe 持續評估產品功能，尋找應以更現代的替代方式來取代�
   </tr>
   <tr>
   <td>Demdex 網域<br></td>
-  <td><p> 自Campaign第21.1.3發行版本開始，已棄用使用於匯入和匯出受眾至Adobe CX Enterprise的Demdex網域。 <a href="../../integrations/using/configuring-shared-audiences-integration-in-adobe-campaign.md">瞭解更多</a></p> 
+  <td><p> 自Campaign第21.1.3發行版本開始，已棄用使用於匯入和匯出受眾至Adobe CX Enterprise的Demdex網域。 <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/configuring-shared-audiences-integration-in-adobe-campaign" target="_blank">了解更多</a> (Campaign v8 文件)</p> 
   </td>
   </tr>
    <tr> 

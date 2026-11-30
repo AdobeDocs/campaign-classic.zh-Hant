@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Optimization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 368b67eeb68b0944be5db674fd6a18914dea86ad
+source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
 workflow-type: tm+mt
-source-wordcount: '1453'
+source-wordcount: '1468'
 ht-degree: 9%
 ---
 # 安裝Campaign Classic內建套件{#installing-campaign-standard-packages}
@@ -223,7 +223,7 @@ ht-degree: 9%
   </tr> 
   <tr> 
    <td> Adobe Experience Cloud共用受眾整合<br /> </td> 
-   <td> 可讓您與Adobe CX Enterprise解決方案和應用程式交換和共用對象/區段。 需要IMS。 <a href="../../integrations/using/sharing-audiences-with-adobe-experience-cloud.md">深入瞭解</a> <br /> </td> 
+   <td> 可讓您與Adobe CX Enterprise解決方案和應用程式交換和共用對象/區段。 需要IMS。 <a href="https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">深入瞭解</a> （Campaign v8檔案） <br /> </td> 
    <td> 行銷<br /> </td> 
   </tr> 
   <tr> 

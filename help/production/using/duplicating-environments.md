@@ -27,10 +27,10 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
+source-git-commit: b465480b35e0fa38bee7a1760a05f984b46e9366
 workflow-type: tm+mt
-source-wordcount: '1321'
-ht-degree: 3%
+source-wordcount: '1335'
+ht-degree: 2%
 ---
 # 複製環境{#duplicating-environments}
 
@@ -121,7 +121,7 @@ pg_dump mydatabase > mydatabase.sql
 >
 >套件匯出中要匯出的行數為1000行。 如果選項數或外部帳戶數超過1000，您必須執行數個匯出。
 > 
->如需詳細資訊，請參閱[本區段](../../platform/using/working-with-data-packages.md#exporting-packages)。
+>如需詳細資訊，請參閱[本節](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/developer/packages#export-packages){target="_blank"} （Campaign v8檔案）。
 
 >[!NOTE]
 >

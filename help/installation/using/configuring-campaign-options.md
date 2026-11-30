@@ -38,7 +38,7 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
+source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
 workflow-type: tm+mt
 source-wordcount: '3898'
 ht-degree: 1%
@@ -771,11 +771,11 @@ ht-degree: 1%
   </tr> 
   <tr> 
    <td> <span class="uicontrol">TNT_EdgeServer</span> <br /> </td> 
-   <td> 用於整合的Adobe Target伺服器。 依預設，已選取此選項。 此值對應至Adobe Target網域伺服器，然後是值/m2。 例如： tt.omtrdc.net/m2.<br /> 請參閱<a href="../../integrations/using/configuring-the-integration-with-adobe-target.md">此節</a>.<br /> </td> 
+   <td> 用於整合的Adobe Target伺服器。 依預設，已選取此選項。 此值對應至Adobe Target網域伺服器，然後是值/m2。 例如： tt.omtrdc.net/m2.<br /> 請參閱<a href="../../integrations/using/other-v7-specificities.md#target">此節</a>.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">TNT_TenantName</span> <br /> </td> 
-   <td> Adobe Target組織名稱。 此值對應至Adobe Target使用者端的名稱。<br /> 請參閱<a href="../../integrations/using/configuring-the-integration-with-adobe-target.md">此節</a>.<br /> </td> 
+   <td> Adobe Target組織名稱。 此值對應至Adobe Target使用者端的名稱。<br /> 請參閱<a href="../../integrations/using/other-v7-specificities.md#target">此節</a>.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">AAM_DataSourceId</span> <br /> </td> 

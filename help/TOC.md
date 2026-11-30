@@ -8,10 +8,10 @@ user-guide-description: Adobe Campaign Classic v7 產品文件。
 sub-product: adobe campaign classic
 type: Documentation
 nudge: false
-source-git-commit: 368b67eeb68b0944be5db674fd6a18914dea86ad
+source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
 workflow-type: tm+mt
-source-wordcount: '1350'
-ht-degree: 97%
+source-wordcount: '1217'
+ht-degree: 96%
 ---
 
 # Adobe Campaign Classic v7 文件 {#using}
@@ -34,24 +34,13 @@ ht-degree: 97%
     + [版本升級](platform/using/faq-build-upgrade.md)
   + 隱私權 {#privacy}
     + [隱私權與同意](platform/using/privacy-and-recommendations.md)
-    + [隱私權管理](platform/using/privacy-management.md)
     + 隱私權請求 {#privacy-requests}
       + [建立及管理隱私權請求](platform/using/privacy-requests-ui.md)
       + [自動隱私權請求流程](platform/using/privacy-requests-api.md)
-    + [選擇退出個人資訊銷售](platform/using/privacy-requests-ccpa.md)
   + 輪廓管理 {#profile-management}
     + [關於輪廓](platform/using/about-profiles.md)
     + [更新資料](platform/using/updating-data.md)
-  + 匯入及匯出資料 {#importing-and-exporting-data}
-    + 建立一般匯入和匯出 {#generic-imports-exports}
-      + [監視作業執行](platform/using/monitoring-jobs-execution.md)
-      + [一般匯入範例](platform/using/import-operations-samples.md)
-    + 管理資料加密和壓縮 {#managing-data-encryption-compression}
-      + [在處理前先解壓縮或解密檔案](platform/using/unzip-decrypt.md)
-      + [在處理前先壓縮或加密檔案](platform/using/zip-encrypt.md)
-    + 最佳實務及疑難排解 {#best-practices}
-      + [匯入和匯出最佳實務](platform/using/import-export-best-practices.md)
-      + [SFTP 伺服器最佳實務及疑難排解](platform/using/sftp-server-usage.md)
+  + [匯入及匯出資料](platform/using/import-and-export-data.md)
   + 權限 {#permissions}
     + [開始使用權限](platform/using/access-management.md)
     + 原生驗證 (舊版) {#native}
@@ -269,14 +258,6 @@ ht-degree: 97%
     + [編輯探索工具階層](configuration/using/edition.md)
   + 使用自訂收件者表格 {#use-a-custom-recipient-table}
     + [關於自訂收件者表格](configuration/using/about-custom-recipient-table.md)
-    + [結構描述特性](configuration/using/schema-characteristics.md)
-    + [目標對應](configuration/using/target-mapping.md)
-    + [設定介面](configuration/using/configuring-the-interface.md)
-    + [種子地址](configuration/using/seed-addresses.md)
-    + [建立篩選器](configuration/using/creating-filters.md)
-    + [使用工作流程建立輪廓清單](configuration/using/creating-a-profile-list-with-a-workflow.md)
-    + [管理工作流程](configuration/using/managing-workflows.md)
-    + [管理報告](configuration/using/managing-reports.md)
   + 設定網路追蹤 {#setting-up-web-tracking}
     + [關於網路追蹤](configuration/using/about-web-tracking.md)
     + [網路追蹤模式](configuration/using/web-tracking-mode.md)
@@ -391,12 +372,6 @@ ht-degree: 97%
 + 與[!DNL Adobe CX Enterprise]整合 {#integrating-with-adobe-experience-cloud}
   + [開始使用 Campaign 整合](integrations/using/about-campaign-integrations.md)
   + [建立 Adobe 技術帳戶](integrations/using/oauth-technical-account.md)
-  + Adobe Experience Cloud Triggers {#experience-triggers}
-    + [使用 [!DNL Experience Cloud Triggers]](integrations/using/about-triggers.md)
-    + [設定管道](integrations/using/configuring-pipeline.md)
-    + [設定自訂實施的事件](integrations/using/events.md)
-    + [管道監視](integrations/using/pipeline-monitoring.md)
-    + [管道疑難排解](integrations/using/pipeline-troubleshooting.md)
   + Adobe Experience Platform 來源和目標 {#aep-sources-destinations}
     + [使用來源和目的地](integrations/using/get-started-sources-destinations.md)
     + [將 Adobe Experience Platform 客群內嵌至 Campaign](integrations/using/ingest-aep-data.md)
@@ -404,20 +379,7 @@ ht-degree: 97%
   + Adobe Analytics 連接器{#analytics-connector}
     + [開始使用 Adobe Analytics 連接器](integrations/using/gs-aa.md)
     + [Adobe Analytics 連接器佈建](integrations/using/adobe-analytics-provisioning.md)
-  + 客群共用 {#audience-sharing}
-    + [透過  [!DNL Adobe CX Enterprise] 分享客群](integrations/using/sharing-audiences-with-adobe-experience-cloud.md)
-    + [向 Adobe 提交請求](integrations/using/submitting-request-to-adobe.md)
-    + [於  [!DNL Adobe Campaign] 設定共用客群整合](integrations/using/configuring-shared-audiences-integration-in-adobe-campaign.md)
-    + {hide-from-toc}[疑難排解](integrations/using/integrations-troubleshooting.md)
-    + [匯入和匯出客群](integrations/using/importing-and-exporting-audiences.md)
-  + 資產共用 {#asset-sharing}
-    + [透過  [!DNL Adobe CX Enterprise] 分享資產體驗](integrations/using/sharing-assets-with-adobe-experience-cloud.md)
-    + [設定存取權至 [!DNL Assets]](integrations/using/configuring-access-to-assets.md)
-    + [插入共用資產](integrations/using/inserting-a-shared-asset.md)
-  + Adobe Experience Manager {#adobe-experience-manager}
-    + [設定整合](integrations/using/configuring-the-integration.md)
-  + Adobe Target {#adobe-target}
-    + [透過 [!DNL Adobe Target]設定整合](integrations/using/configuring-the-integration-with-adobe-target.md)
+  + [其他v7整合特性](integrations/using/other-v7-specificities.md)
 + 整合社交媒體 {#integrating-with-social-media}
   + [關於社交行銷](social/using/about-social-marketing.md)
 + 技術說明 {#technotes}

@@ -18,7 +18,7 @@ feature_v2:
 subfeature_v2:
   - id: e656c701-3899-4db3-989c-de0980ddfffa
     internal-label: Installation
-source-git-commit: 4ae19a379120bb39444c3e81392a7dbb0b6da3ba
+source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
 workflow-type: tm+mt
 source-wordcount: '337'
 ht-degree: 37%
@@ -43,8 +43,8 @@ Adobe Campaign Classic 隨附了一套模組和選項。 這些模組的可用�
 | 管理中間來源平台 | 按需 | 按需 | 可用 | [了解更多](../../installation/using/mid-sourcing-server.md) |
 | 透過Litmus的收件匣轉譯 | 按需 | 按需 | 可用 | [了解更多](../../delivery/using/inbox-rendering.md) |
 | 與IMS整合(Adobe ID) | 按需 | 按需 | 按需 | [了解更多](../../integrations/using/about-adobe-id.md) |
-| 加密/解密檔案傳輸的資料 | 按需 | 可用 | 可用 | [了解更多](../../platform/using/unzip-decrypt.md) |
-| 壓縮/解壓縮檔案 | 按需 | 可用 | 可用 | [了解更多](../../platform/using/unzip-decrypt.md) |
+| 加密/解密檔案傳輸的資料 | 按需 | 可用 | 可用 | [了解更多](../../platform/using/import-and-export-data.md) |
+| 壓縮/解壓縮檔案 | 按需 | 可用 | 可用 | [了解更多](../../platform/using/import-and-export-data.md) |
 | 網域名稱委派 | 按需 | 按需 | 不適用 | [了解更多](https://experienceleague.adobe.com/docs/control-panel/using/subdomains-and-certificates/setting-up-new-subdomain.html?lang=zh-Hant) |
 | 安裝SpamAssassin | 按需 | 可用 | 可用 | [了解更多](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/deliverability-management/spamassassin){target="_blank"} (Campaign v8 文件) |
 | 存取傳遞能力報告 | 可用 | 按需 | 可用 | [了解更多](../../delivery/using/about-delivery-monitoring.md#deliverability-monitoring) |
