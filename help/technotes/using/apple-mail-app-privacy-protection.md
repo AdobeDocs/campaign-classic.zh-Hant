@@ -41,10 +41,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 59d78c785d8984861fd537c2f64f82a7d2d77fbf
+source-git-commit: fb39324f398389f3fc5709856f4aee31d460e8f0
 workflow-type: tm+mt
-source-wordcount: '2150'
-ht-degree: 0%
+source-wordcount: '2181'
+ht-degree: 1%
 ---
 # Apple郵件應用程式中的郵件隱私保護
 
@@ -95,7 +95,7 @@ Apple的新功能是未來產業在電子郵件隱私保護方面的面貌。 �
 
 * **[!UICONTROL Operating Systems]**&#x200B;報告
 
-  若要識別每個作業系統和每個版本的訪客比例，請使用此報表。 [瞭解詳情](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#operating-systems){target="_blank"} （Campaign v8檔案）。
+  若要識別每個作業系統和每個版本的訪客比例，請使用此報表。 [閱讀更多](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#operating-systems){target="_blank"} (Campaign v8 文件)。
 
   您可以檢視每個作業系統相對於訪客總數的訪客劃分。
 
@@ -107,7 +107,7 @@ Apple的新功能是未來產業在電子郵件隱私保護方面的面貌。 �
 
 * **[!UICONTROL Breakdown of opens]**&#x200B;報告
 
-  若要識別每個作業系統的電子郵件開啟比例，請使用此報表。 [瞭解詳情](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#breakdown-of-opens){target="_blank"} （Campaign v8檔案）。
+  若要識別每個作業系統的電子郵件開啟比例，請使用此報表。 [閱讀更多](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#breakdown-of-opens){target="_blank"} (Campaign v8 文件)。
 
   ![](../../reporting/using/assets/dlv_useragent_report.png)
 
@@ -127,7 +127,7 @@ Apple的新功能是未來產業在電子郵件隱私保護方面的面貌。 �
 
   ![](assets/identify-email-open-tracking-2.png)
 
-* 您可以使用預先定義的篩選器。 請參閱[Campaign v8檔案](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/designing-queries/create-a-filter.html?lang=zh-Hant){target="_blank"}。
+* 您可以使用預先定義的篩選器。 請參閱[Campaign v8檔案](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/designing-queries/create-a-filter.html){target="_blank"}。
 
   ![](assets/identify-email-open-tracking-3.png)
 
@@ -172,7 +172,7 @@ Apple的新功能是未來產業在電子郵件隱私保護方面的面貌。 �
 >
 >我們強烈建議您在非生產環境中測試及驗證此套件。
 
-下載[範例套件](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml)並安裝。 [了解更多資訊](../../platform/using/working-with-data-packages.md#importing-packages)。
+下載[範例套件](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml)並安裝。 [深入瞭解](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages#import-packages){target="_blank"} （Campaign v8檔案）。
 
 安裝套件後，您可以從包含執行個體中現成技術工作流程的資料夾存取工作流程：
 
@@ -369,11 +369,11 @@ Apple的新功能是未來產業在電子郵件隱私保護方面的面貌。 �
 
 #### 如何保留追蹤資料？
 
-若要保留追蹤資料，您必須將其從Adobe Campaign匯出至資訊系統。 [瞭解詳情](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/data/import){target="_blank"} （Campaign v8檔案）。
+若要保留追蹤資料，您必須將其從Adobe Campaign匯出至資訊系統。 [閱讀更多](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (Campaign v8 文件)。
 
 >[!IMPORTANT]
 >
->下列範例著重於現成可用的結構描述`nms:Recipient`，這是預設的設定檔結構描述。 如果您使用附加到自訂設定檔的其他自訂目標對應，我們建議您將此匯出策略擴充到所有自訂記錄表。 [閱讀更多](../../configuration/using/target-mapping.md)。
+>下列範例著重於現成可用的結構描述`nms:Recipient`，這是預設的設定檔結構描述。 如果您使用附加到自訂設定檔的其他自訂目標對應，我們建議您將此匯出策略擴充到所有自訂記錄表。 [閱讀更多](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"} (Campaign v8 文件)。
 
 ##### 原則
 
