@@ -17,7 +17,7 @@ feature_v2:
 subfeature_v2:
   - id: cbcf4d90-26be-46e2-b16a-aebc529dc41e
     internal-label: Analytics integration
-source-git-commit: 9c678f353d367115bc188da80f07e018c44e2612
+source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
 workflow-type: tm+mt
 source-wordcount: '889'
 ht-degree: 3%
@@ -50,7 +50,7 @@ Adobe Analytics 1.4 API [即將結束生命週期](https://developer.adobe.com/a
 1. [將您的Campaign環境](../../production/using/build-upgrade.md)升級至包含Adobe Analytics 2.0變更的組建。 您可以確認從[!UICONTROL Help > About...]執行哪個組建（請參閱[如何檢查您的Campaign版本](../../platform/using/launching-adobe-campaign.md#getting-your-campaign-version)）。
 1. 檢閱上述哪些使用案例適用於您的執行個體，因為下一步將視其而定。
 1. 如果您使用再行銷流程，[!UICONTROL webAnalyticsFindConverted]工作流程需要專用的SFTP通道才能與Adobe Analytics 2.0交換資料。 請依照以下步驟進行設定；否則，請跳至下一個步驟。
-   1. 使用金鑰式驗證來布建執行個體的SFTP伺服器，遵循您套用至任何其他外部SFTP整合的相同[SFTP伺服器最佳實務](../../platform/using/sftp-server-usage.md)。 Adobe提供[範例SFTP安裝指令碼](https://experience.adobe.com/#/downloads/content/software-distribution/en/campaign.html?package=/content/software-distribution/en/details.html/content/dam/campaign/public/setup_sftp.zip){target="_blank"}來協助您開始使用。
+   1. 使用金鑰式驗證來布建執行個體的SFTP伺服器，遵循您套用至任何其他外部SFTP整合的相同[SFTP伺服器最佳實務](../../platform/using/import-and-export-data.md)。 Adobe提供[範例SFTP安裝指令碼](https://experience.adobe.com/#/downloads/content/software-distribution/en/campaign.html?package=/content/software-distribution/en/details.html/content/dam/campaign/public/setup_sftp.zip){target="_blank"}來協助您開始使用。
    1. 執行隨新組建提供的指令碼，在Adobe Analytics中註冊該伺服器的連線詳細資料：
 
       ```
@@ -64,8 +64,8 @@ Adobe Analytics 1.4 API [即將結束生命週期](https://developer.adobe.com/a
       ```
 
    1. 在SFTP伺服器上將Adobe Analytics加入允許清單，因為再行銷匯出只會從一組固定的Adobe IP範圍啟動：
-      * [查詢目前的Adobe Analytics資料收集IP位址](https://experienceleague.adobe.com/zh-hant/docs/core-services/interface/data-collection/ip-addresses){target="_blank"}，並將其新增至您的SFTP伺服器允許清單。 以FTP為基礎的Analytics匯出（包括資料摘要）只會來自倫敦、奧勒岡和新加坡區域的IPv4位址。
-      * [擷取Adobe Analytics公開金鑰](https://experienceleague.adobe.com/zh-hant/docs/experience-cloud-kcs/kbarticles/ka-18141){target="_blank"}並將其新增至SFTP伺服器上的`authorized_keys`檔案，以便Analytics能夠進行驗證。
+      * [查詢目前的Adobe Analytics資料收集IP位址](https://experienceleague.adobe.com/en/docs/core-services/interface/data-collection/ip-addresses){target="_blank"}，並將其新增至您的SFTP伺服器允許清單。 以FTP為基礎的Analytics匯出（包括資料摘要）只會來自倫敦、奧勒岡和新加坡區域的IPv4位址。
+      * [擷取Adobe Analytics公開金鑰](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-18141){target="_blank"}並將其新增至SFTP伺服器上的`authorized_keys`檔案，以便Analytics能夠進行驗證。
 1. 在Campaign Explorer樹狀結構中的&#x200B;**[!UICONTROL Administration]> [!UICONTROL Platform] >[!UICONTROL Options]**&#x200B;下，在[!UICONTROL xtkOption]中建立或設定選項`longvalue`為`1`，以在您的執行個體上啟用`FEATUREFLAG_USE_ANALYTICS_20_API`功能標幟。 無論上述使用案例適用於您，都需要執行此步驟。
 1. 在停用任何舊的連線之前，透過實施適用於您執行個體的每個使用案例來驗證移轉(傳送測試行銷活動、檢查指標是否進入Analytics，以及確認再行銷資料（如果適用）)。
 
@@ -94,7 +94,7 @@ Adobe Analytics 1.4 API [即將結束生命週期](https://developer.adobe.com/a
 
 1. 按一下 **[!UICONTROL Save]**。
 
-當您在下一步設定外部帳戶時，Campaign會自動探索此分類集。 如需分類集的詳細資訊，請參閱[Adobe Analytics檔案](https://experienceleague.adobe.com/zh-hant/docs/analytics/components/classifications/sets/create-set){target="_blank"}。
+當您在下一步設定外部帳戶時，Campaign會自動探索此分類集。 如需分類集的詳細資訊，請參閱[Adobe Analytics檔案](https://experienceleague.adobe.com/en/docs/analytics/components/classifications/sets/create-set){target="_blank"}。
 
 ## 需要協助嗎? {#need-help}
 
