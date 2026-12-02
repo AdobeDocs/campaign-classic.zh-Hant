@@ -36,9 +36,9 @@ topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
 source-git-commit: 8d0251fca564105652db7015893d93c5429e0c43
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1643'
-ht-degree: 98%
+ht-degree: 100%
 ---
 # 最新版本 {#latest-release}
 
@@ -46,11 +46,11 @@ ht-degree: 98%
 
 ## 版本 7.4.5 {#release-7-4-5}
 
-### 建置9421 {#build-9421}
+### 版本編號 9421 {#build-9421}
 
 [!BADGE 一般可用性]{type=Positive url="https://experienceleague.adobe.com/docs/campaign-classic/using/release-notes/rn-overview.html?lang=zh-Hant#rn-statuses" tooltip="一般可用性"}
 
-_2026年11月18日_
+_2026 年 11 月 18 日_
 
 #### 安全性改善 {#security-7-4-5-9421}
 
@@ -75,11 +75,11 @@ _2026 年 10 月 15 日_
 
 ## 版本 7.4.4 {#release-7-4-4}
 
-### 建置9404 {#build-9404}
+### 版本編號 9404 {#build-9404}
 
 [!BADGE 一般可用性]{type=Positive url="https://experienceleague.adobe.com/docs/campaign-classic/using/release-notes/rn-overview.html?lang=zh-Hant#rn-statuses" tooltip="一般可用性"}
 
-_2026年11月18日_
+_2026 年 11 月 18 日_
 
 #### 安全性改善 {#security-7-4-4-9404}
 

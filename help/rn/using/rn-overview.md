@@ -36,7 +36,7 @@ topic_v2:
 source-git-commit: e737155048b50f18207ab7d2f3dfd4a4b0d48557
 workflow-type: tm+mt
 source-wordcount: '1202'
-ht-degree: 98%
+ht-degree: 99%
 ---
 # 版本更新 {#rn-overview}
 
@@ -198,4 +198,4 @@ Adobe 團隊將帶領並引導您的組織完成這個過程。
 * [已棄用及已移除的功能](../../rn/using/deprecated-features.md)
 * [版本編號升級常見問答集](../../platform/using/faq-build-upgrade.md)
 
-若要接收新[!DNL Adobe CX Enterprise]解決方案發行版本的通知，請訂閱[Adobe優先產品更新](https://www.adobe.com/tw/subscription/priority-product-update.html)。
+若要接收最新 [!DNL Adobe CX Enterprise] 解決方案發行版本的通知，請訂閱 [Adobe Priority Product Update](https://www.adobe.com/tw/subscription/priority-product-update.html)。
