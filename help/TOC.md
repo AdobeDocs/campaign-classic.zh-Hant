@@ -11,7 +11,7 @@ nudge: false
 source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
 workflow-type: tm+mt
 source-wordcount: '1217'
-ht-degree: 96%
+ht-degree: 99%
 ---
 
 # Adobe Campaign Classic v7 文件 {#using}
@@ -154,13 +154,13 @@ ht-degree: 96%
 + 操作與監視 {#monitoring-campaign-classic}
   + 簡介 {#introduction}
     + [前言](production/using/foreword.md)
-    + [架構與開放連線埠](production/using/architecture-and-open-ports.md)
+    + [架構與開放連接埠](production/using/architecture-and-open-ports.md)
     + [監視指南](production/using/monitoring-guidelines.md)
   + 生產程序 {#production-procedures}
     + [設定原則](production/using/configuration-principle.md)
     + [操作原則](production/using/operating-principle.md)
     + [管理](production/using/administration.md)
-    + [Syslogd連線埠和安全區域](production/using/syslogd-port-and-security-zones.md)
+    + [Syslogd 連接埠和安全區域](production/using/syslogd-port-and-security-zones.md)
     + [記錄檔案](production/using/log-files.md)
     + [監視流程](production/using/monitoring-processes.md)
     + [常用指令](production/using/usual-commands.md)
@@ -170,7 +170,7 @@ ht-degree: 96%
     + [複製環境](production/using/duplicating-environments.md)
     + [資料庫清除工作流程](production/using/database-cleanup-workflow.md)
   + 更新 Adobe Campaign {#updating-adobe-campaign}
-    + [關於更新行銷活動](production/using/introduction.md)
+    + [關於更新 Campaign](production/using/introduction.md)
     + [執行建置升級](production/using/build-upgrade.md)
     + [升級程序 (內部部署)](production/using/upgrading.md)
     + [切換至 Unicode](production/using/switching-to-unicode.md)
@@ -369,7 +369,7 @@ ht-degree: 96%
     + [設定報告存取權](reporting/using/configuring-access-to-the-report.md)
     + [針對報吿的動作](reporting/using/actions-on-reports.md)
   + [以 cubes 設計報吿](reporting/using/ac-cubes.md)
-+ 與[!DNL Adobe CX Enterprise]整合 {#integrating-with-adobe-experience-cloud}
++ 與 [!DNL Adobe CX Enterprise] 整合 {#integrating-with-adobe-experience-cloud}
   + [開始使用 Campaign 整合](integrations/using/about-campaign-integrations.md)
   + [建立 Adobe 技術帳戶](integrations/using/oauth-technical-account.md)
   + Adobe Experience Platform 來源和目標 {#aep-sources-destinations}

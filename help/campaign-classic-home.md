@@ -33,11 +33,11 @@ topic_v2:
 source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
 workflow-type: tm+mt
 source-wordcount: '934'
-ht-degree: 37%
+ht-degree: 97%
 ---
 # Campaign Classic v7 文件 {#campaign-classic-documentation}
 
-本檔案說明適用於&#x200B;**內部部署和混合**&#x200B;部署的Campaign Classic v7：安裝、設定、升級、作業以及v7特有的功能。 如果您的執行個體是由Adobe (Managed Cloud Services)託管，請參閱[Campaign v8檔案](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/campaign-home){target="_blank"}。 Campaign v8檔案相同內容的重複專案不再於此處：請參閱[從v7到v8](#from-v7-to-v8)。
+本文件說明適用於&#x200B;**內部部署和混合**&#x200B;部署的 Campaign Classic v7：安裝、設定、升級、作業以及 v7 特有的功能。 如果您的執行個體是由 Adobe (Managed Cloud Services) 託管，請參閱 [Campaign v8 文件](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/campaign-home){target="_blank"}。 此處不再重複列出 Campaign v8 以相同方式說明的內容：請參閱 [從 v7 到 v8](#from-v7-to-v8)。
 
 <!--![](platform/using/assets/do-not-localize/banner_acc_doc.jpg) -->
 
@@ -48,9 +48,9 @@ ht-degree: 37%
 >[!BEGINTABS]
 
 
->[!TAB 2026年10月版本已上線！]
+>[!TAB 2026 年 10 月發行版本已上線！]
 
-Campaign Classic v7.4.5 - 2026年10月建置版本（建置版本9420）針對Analytics外部帳戶、卡在個人化擱置狀態的傳送、伺服器CPU使用情況、間歇性資料模型更新失敗、傳送建立中的垃圾郵件檢查錯誤，以及週期性軟退信的隔離提供修正。
+Campaign Classic v7.4.5 - 2026 年 10 月建置版本 (版本編號 9420) 針對 Analytics 外部帳戶、卡在個人化待處理狀態的即時傳遞、伺服器 CPU 使用率、間歇性資料模型更新失敗、建立傳遞時的垃圾郵件檢查錯誤，以及定期軟退信的隔離提供修正。
 
 [![影像](assets/do-not-localize/learn-more-button.svg)](rn/using/latest-release.md)
 
@@ -99,34 +99,34 @@ Campaign Classic v7.4.5 - 2026年10月建置版本（建置版本9420）針對An
     <td>
       <img src="assets/do-not-localize/icon-configure.svg" width="35px">
       <br/>
-      <strong>管理員</strong><br/><a href="production/using/architecture-and-open-ports.md">架構原則</a> - <a href="production/using/syslogd-port-and-security-zones.md">設定Campaign</a> - <a href="platform/using/launching-adobe-campaign.md">連線至Campaign</a> - <a href="installation/using/external-accounts.md">連線至外部系統</a> - <a href="platform/using/access-management.md">許可權</a> - <a href="platform/using/privacy-management.md">隱私權和同意</a> - <a href="production/using/build-upgrade.md">執行組建升級</a> - <a href="delivery/using/about-deliverability.md">傳遞能力</a>
+      <strong>管理員</strong><br/><a href="production/using/architecture-and-open-ports.md">架構原則</a> - <a href="production/using/syslogd-port-and-security-zones.md">設定 Campaign</a> - <a href="platform/using/launching-adobe-campaign.md">連線至 Campaign</a> - <a href="installation/using/external-accounts.md">連線至外部系統</a> - <a href="platform/using/access-management.md">權限</a> - <a href="platform/using/privacy-management.md">隱私權 &amp; 同意</a> - <a href="production/using/build-upgrade.md">執行建置升級</a> - <a href="delivery/using/about-deliverability.md">傳遞能力</a>
     </td>
     <td>
       <img src="assets/do-not-localize/icon-send.svg" width="35px">
       <br/>
-      <strong>行銷人員</strong><br/><a href="https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/new/campaign-ui" target="_blank">使用者介面</a> （Campaign v8檔案） - <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import" target="_blank">匯入和匯出資料</a> （Campaign v8檔案） - <a href="https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/audience/create-audiences/create-audiences" target="_blank">建立清單</a> （Campaign v8檔案） - <a href="delivery/using/about-services-and-subscriptions.md">服務與訂閱</a> - <a href="delivery/using/communication-channels.md">通訊頻道</a> - <a href="delivery/using/about-personalization.md">Personalization</a> - <a href="https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/create-message" target="_blank">傳送校樣</a> （Campaign v8檔案） - <a href="delivery/using/get-started-a-b-testing.md">A/B測試</a> - <a href="message-center/using/about-transactional-messaging.md">異動訊息</a> - <a href="interaction/using/interaction-and-offer-management.md">互動和優惠管理</a> - <a href="https://experienceleague.adobe.com/zh-hant/docs/campaign/automation/workflows/introduction/about-workflows" target="_blank">使用工作流實現自動化</a>（Campaign v8文檔） - <a href="https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/set-up-campaigns.html?lang=zh-Hant" target="_blank">行銷活動</a> - <a href="https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/analytics/tracking/tracking" target="_blank">消息跟蹤</a>（Campaign v8文檔） - <a href="https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/analytics/reports/gs-reporting" target="_blank">報表</a>（Campaign v8文檔）
+      <strong>行銷人員</strong><br/><a href="https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/new/campaign-ui" target="_blank">使用者介面</a> (Campaign v8 文件) - <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import" target="_blank">匯入 &amp; 匯出資料</a> (Campaign v8 文件) - <a href="https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/audience/create-audiences/create-audiences" target="_blank">建立清單</a> (Campaign v8 文件) - <a href="delivery/using/about-services-and-subscriptions.md">服務 &amp; 訂閱</a> - <a href="delivery/using/communication-channels.md">通訊管道</a> - <a href="delivery/using/about-personalization.md">個人化</a> - <a href="https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/create-message" target="_blank">傳送校樣</a> (Campaign v8 文件) - <a href="delivery/using/get-started-a-b-testing.md">A/B 測試</a> - <a href="message-center/using/about-transactional-messaging.md">交易型訊息</a> - <a href="interaction/using/interaction-and-offer-management.md">互動 &amp; 產品建議管理</a> - <a href="https://experienceleague.adobe.com/zh-hant/docs/campaign/automation/workflows/introduction/about-workflows" target="_blank">透過工作流程自動化</a> (Campaign v8 文件) - <a href="https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/set-up-campaigns.html?lang=zh-Hant" target="_blank">行銷活動</a> - <a href="https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/analytics/tracking/tracking" target="_blank">訊息追蹤</a> (Campaign v8 文件) - <a href="https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/analytics/reports/gs-reporting" target="_blank">報告</a> (Campaign v8 文件)
     </td>
     <td>
       <img src="assets/do-not-localize/icon-dev.svg" width="35px">
       <br/>
-      <strong>開發人員</strong><br/><a href="https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/developer/datamodel" target="_blank">資料模型說明</a> （Campaign v8檔案） - <a href="configuration/using/about-schema-reference.md">結構描述結構</a> - <a href="configuration/using/editing-forms.md">輸入表單</a> - <a href="configuration/using/about-web-services.md">API</a> - <a href="https://experienceleague.adobe.com/zh-hant/tools/campaign-api" target="_blank">JSAPI參考檔案</a> - <a href="configuration/using/about-custom-recipient-table.md">自訂收件者表格</a>
+      <strong>開發人員</strong><br/><a href="https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/developer/datamodel" target="_blank">資料模型說明</a> (Campaign v8 文件) - <a href="configuration/using/about-schema-reference.md">結構描述結構</a> - <a href="configuration/using/editing-forms.md">輸入表單</a> - <a href="configuration/using/about-web-services.md">API</a> - <a href="https://experienceleague.adobe.com/zh-hant/tools/campaign-api" target="_blank">JSAPI 參考文件</a> - <a href="configuration/using/about-custom-recipient-table.md">自訂收件者表格</a>
     </td>
   </tr>
 </table>
 
-## 從v7到v8 {#from-v7-to-v8}
+## 從 v7 到 v8 {#from-v7-to-v8}
 
-Campaign v8檔案中記錄的內容已從v7檔案中移除。 使用此表格來尋找它。
+Campaign v8 文件中記載的內容已從 v7 文件中移除。 使用此表格來尋找它。
 
-| 如果您正在尋找…… | 前往Campaign v8檔案 |
+| 如果您正在尋找…… | 前往 Campaign v8 文件 |
 | --- | --- |
 | 使用者介面 | [探索使用者介面](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/new/campaign-ui){target="_blank"} |
 | 設定檔、清單、匯入和匯出 | [匯入設定檔和資料](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} |
 | 工作流程 | [關於工作流程](https://experienceleague.adobe.com/zh-hant/docs/campaign/automation/workflows/introduction/about-workflows){target="_blank"} |
 | 行銷活動 | [開始使用行銷活動](https://experienceleague.adobe.com/zh-hant/docs/campaign/automation/campaign-orchestration/set-up-campaigns){target="_blank"} |
-| 建立和傳送傳遞 | [建立訊息](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/create-message){target="_blank"} |
+| 建立和傳送即時傳遞 | [建立訊息](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/create-message){target="_blank"} |
 | 內建報告 | [開始使用報告](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/analytics/reports/gs-reporting){target="_blank"} |
-| 權限 | [開始使用許可權](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/permissions/gs-permissions){target="_blank"} |
+| 權限 | [開始使用權限](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/permissions/gs-permissions){target="_blank"} |
 | 輸入表單 | [開始使用輸入表單](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"} |
 
 ## 其他資源
