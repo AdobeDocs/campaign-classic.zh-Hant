@@ -40,12 +40,18 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '295'
-ht-degree: 38%
+source-wordcount: '358'
+ht-degree: 32%
 ---
 # 隱私權與同意{#privacy-and-recommendations}
+
+>[!NOTE]
+>
+>作為從Campaign v7轉變到v8的一部分，Campaign Classic檔案集已簡化並重新組織。 Campaign v8檔案集中現在提供常見功能。 若要進一步瞭解隱私權管理，請參閱[Campaign v8檔案](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/privacy/security){target=_blank}。
+>
+>[![影像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/privacy/security){target="_blank"}
 
 ## 一般性建議 {#general-recommendations}
 
@@ -63,7 +69,7 @@ Adobe Campaign 是一款強大的工具，用於收集和處理包括個人資�
 
 * [隱私權管理](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/privacy/security#privacy-management){target="_blank"}：法規（GDPR、CCPA、PDPA、LGPD、CASL、VCDPA和CPA）、存取許可權和被遺忘的權利、同意管理、資料保留和許可權管理。
 * [個人資料和角色](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/privacy/security#personal-data){target="_blank"}：資料控制方、資料處理方和資料主體角色。
-* [選擇退出個人資訊銷售(CCPA)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/privacy-ccpa){target="_blank"}：儲存並追蹤選擇退出個人資料銷售的情形。
+* [選擇退出個人資訊銷售(CCPA)](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/privacy/privacy-ccpa){target="_blank"}：儲存並追蹤選擇退出個人資料銷售的情形。
 * [追蹤功能](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/privacy/security#tracking-capabilities){target="_blank"}： Cookie、訊息追蹤和網頁追蹤。
 
 ## Campaign v7的隱私權 {#v7-documentation}

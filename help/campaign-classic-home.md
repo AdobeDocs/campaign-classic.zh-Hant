@@ -30,9 +30,9 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '934'
+source-wordcount: '935'
 ht-degree: 97%
 ---
 # Campaign Classic v7 文件 {#campaign-classic-documentation}
@@ -99,7 +99,7 @@ Campaign Classic v7.4.5 - 2026 年 10 月建置版本 (版本編號 9420) 針對
     <td>
       <img src="assets/do-not-localize/icon-configure.svg" width="35px">
       <br/>
-      <strong>管理員</strong><br/><a href="production/using/architecture-and-open-ports.md">架構原則</a> - <a href="production/using/syslogd-port-and-security-zones.md">設定 Campaign</a> - <a href="platform/using/launching-adobe-campaign.md">連線至 Campaign</a> - <a href="installation/using/external-accounts.md">連線至外部系統</a> - <a href="platform/using/access-management.md">權限</a> - <a href="platform/using/privacy-management.md">隱私權 &amp; 同意</a> - <a href="production/using/build-upgrade.md">執行建置升級</a> - <a href="delivery/using/about-deliverability.md">傳遞能力</a>
+      <strong>管理員</strong><br/><a href="production/using/architecture-and-open-ports.md">架構原則</a> - <a href="production/using/syslogd-port-and-security-zones.md">設定 Campaign</a> - <a href="platform/using/launching-adobe-campaign.md">連線至 Campaign</a> - <a href="installation/using/external-accounts.md">連線至外部系統</a> - <a href="platform/using/access-management.md">權限</a> - <a href="platform/using/privacy-and-recommendations.md">隱私權 &amp; 同意</a> - <a href="production/using/build-upgrade.md">執行建置升級</a> - <a href="delivery/using/about-deliverability.md">傳遞能力</a>
     </td>
     <td>
       <img src="assets/do-not-localize/icon-send.svg" width="35px">

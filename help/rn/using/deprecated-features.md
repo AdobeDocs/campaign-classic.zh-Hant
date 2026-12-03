@@ -43,10 +43,10 @@ topic_v2:
     internal-label: Security
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '1846'
-ht-degree: 97%
+source-wordcount: '1862'
+ht-degree: 96%
 ---
 # 已棄用及已移除的功能 {#deprecated-and-removed-features}
 
@@ -135,7 +135,7 @@ Adobe 持續評估產品功能，尋找應以更現代的替代方式來取代�
   </td>
   </tr>
    <td>報告<br></td>
-   <td><p>在 Adobe Flash Player 終結壽命後，量規報告和圖表轉譯引擎將不再可用。 <a href="../../reporting/using/creating-a-new-report.md">瞭解更多</a></p>
+   <td><p>在 Adobe Flash Player 終結壽命後，量規報告和圖表轉譯引擎將不再可用。 <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report" target="_blank">瞭解更多</a></p>
   </tr>
   <tr>  
    <td>傳真管道<br></td>

@@ -26,10 +26,10 @@ topic_v2:
     internal-label: Optimization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '1468'
-ht-degree: 9%
+source-wordcount: '1480'
+ht-degree: 8%
 ---
 # 安裝Campaign Classic內建套件{#installing-campaign-standard-packages}
 
@@ -168,7 +168,7 @@ ht-degree: 9%
   </tr> 
   <tr> 
    <td> 行銷分析<br /> </td> 
-   <td> 可讓您分析和測量資料、計算統計資料、簡化和最佳化報告建立和計算。 您也可以建立報告並建置目標母體。 選填。 <a href="../../reporting/using/ac-cubes.md">進一步瞭解</a><br /> </td> 
+   <td> 可讓您分析和測量資料、計算統計資料、簡化和最佳化報告建立和計算。 您也可以建立報告並建置目標母體。 選填。 <a href="https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/analytics/reports/cubes/gs-cubes" target="_blank">進一步瞭解</a><br /> </td> 
    <td> 行銷<br /> </td> 
   </tr> 
   <tr> 
