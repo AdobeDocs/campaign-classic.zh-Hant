@@ -43,10 +43,10 @@ topic_v2:
     internal-label: Security
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '1846'
-ht-degree: 97%
+source-wordcount: '1862'
+ht-degree: 96%
 ---
 # 已棄用及已移除的功能 {#deprecated-and-removed-features}
 
@@ -129,13 +129,13 @@ Adobe 持續評估產品功能，尋找應以更現代的替代方式來取代�
   <tr>
   <td>OAuth 驗證（OAuth 和 JWT）<br></td>
   <td><p> 原本根據 OAuth 驗證設定以存取管道的的觸發程序整合驗證，現已變更並移至 Adobe I/O。此驗證模式已在 Campaign 20.3 版本棄用。<p>
-  <p>如果您使用觸發器整合，請在此頁面</a>中瞭解如何調整實施<a href="https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/connect/ac-triggers" target="_blank"> （Campaign v8檔案）。</p> 
+  <p>如果您使用觸發器整合，請在此頁面</a>中瞭解如何調整實施<a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-triggers" target="_blank"> （Campaign v8檔案）。</p> 
   <p>如需與 OAuth 驗證折舊相關的資訊，請參閱第 <a href="https://github.com/AdobeDocs/analytics-1.4-apis/blob/master/docs/APIEOL.md"> 頁</a></p> 
   <!--p><em>Target removal date: October 20, 2021. Hosted environments benefit from an extension until May 25, 2022. </em></p-->
   </td>
   </tr>
    <td>報告<br></td>
-   <td><p>在 Adobe Flash Player 終結壽命後，量規報告和圖表轉譯引擎將不再可用。 <a href="../../reporting/using/creating-a-new-report.md">瞭解更多</a></p>
+   <td><p>在 Adobe Flash Player 終結壽命後，量規報告和圖表轉譯引擎將不再可用。 <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report" target="_blank">瞭解更多</a></p>
   </tr>
   <tr>  
    <td>傳真管道<br></td>
@@ -143,7 +143,7 @@ Adobe 持續評估產品功能，尋找應以更現代的替代方式來取代�
   </tr>
   <tr>
   <td>Demdex 網域<br></td>
-  <td><p> 自 Campaign 第 21.1.3 發行版本開始，使用於匯入和匯出客群至 Adobe CX Enterprise 的 demdex 網域已不再可用。 <a href="https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/audience/create-audiences/configuring-shared-audiences-integration-in-adobe-campaign" target="_blank">了解更多</a> (Campaign v8 文件)</p> 
+  <td><p> 自 Campaign 第 21.1.3 發行版本開始，使用於匯入和匯出客群至 Adobe CX Enterprise 的 demdex 網域已不再可用。 <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/configuring-shared-audiences-integration-in-adobe-campaign" target="_blank">了解更多</a> (Campaign v8 文件)</p> 
   </td>
   </tr>
    <tr> 

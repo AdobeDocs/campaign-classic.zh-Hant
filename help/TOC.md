@@ -8,9 +8,9 @@ user-guide-description: Adobe Campaign Classic v7 產品文件。
 sub-product: adobe campaign classic
 type: Documentation
 nudge: false
-source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '1217'
+source-wordcount: '1129'
 ht-degree: 99%
 ---
 
@@ -41,6 +41,7 @@ ht-degree: 99%
     + [關於輪廓](platform/using/about-profiles.md)
     + [更新資料](platform/using/updating-data.md)
   + [匯入及匯出資料](platform/using/import-and-export-data.md)
+  + [開始使用報告功能](reporting/using/about-reporting.md)
   + 權限 {#permissions}
     + [開始使用權限](platform/using/access-management.md)
     + 原生驗證 (舊版) {#native}
@@ -345,30 +346,6 @@ ht-degree: 99%
     + [修改標準引擎行為](interaction/using/hooks.md)
     + [分佈式架構](interaction/using/distributed-architectures.md)
     + [資料緩衝區設定](installation/using/interaction-data-buffer.md)
-+ 設計及共用報吿 {#reporting}
-  + 開始使用報告功能 {#reporting-in-adobe-campaign}
-    + [報告的最佳實務](reporting/using/best-practices.md)
-  + 存取內建報吿 {#accessing-built-in-reports}
-    + [關於內建報吿](reporting/using/about-campaign-built-in-reports.md)
-  + 分析群體 {#analyzing-populations}
-    + [什麼是描述性分析](reporting/using/about-descriptive-analysis.md)
-    + [建立您第一個描述性分析報告](reporting/using/using-the-descriptive-analysis-wizard.md)
-    + [管理並設定您的分析報告](reporting/using/processing-a-report.md)
-    + [分析報告使用案例](reporting/using/use-cases.md)
-  + 建立新報吿 {#creating-new-reports}
-    + [設計報吿的關鍵步驟](reporting/using/about-reports-creation-in-campaign.md)
-    + [建立新報吿](reporting/using/creating-a-new-report.md)
-    + [收集資料以進行分析](reporting/using/collecting-data-to-analyze.md)
-    + [使用內容](reporting/using/using-the-context.md)
-    + [建立表格](reporting/using/creating-a-table.md)
-    + [建立圖表](reporting/using/creating-a-chart.md)
-    + [元素版面](reporting/using/element-layout.md)
-    + [定義條件式內容](reporting/using/defining-a-conditional-content.md)
-    + [進階功能](reporting/using/advanced-functionalities.md)
-    + [報吿屬性](reporting/using/properties-of-the-report.md)
-    + [設定報告存取權](reporting/using/configuring-access-to-the-report.md)
-    + [針對報吿的動作](reporting/using/actions-on-reports.md)
-  + [以 cubes 設計報吿](reporting/using/ac-cubes.md)
 + 與 [!DNL Adobe CX Enterprise] 整合 {#integrating-with-adobe-experience-cloud}
   + [開始使用 Campaign 整合](integrations/using/about-campaign-integrations.md)
   + [建立 Adobe 技術帳戶](integrations/using/oauth-technical-account.md)
