@@ -44,11 +44,11 @@ Adobe Campaign可讓您使用內建報表、描述性分析、自訂報表和多
 ## Campaign v7和v8中的報告 {#v8-documentation}
 
 * [開始使用報告](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/analytics/reports/gs-reporting){target="_blank"}：報告工具和內建報告。
-* [內建報告](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/ac-reports/built-in-reports){target="_blank"}：如何存取這些報告，以及[全域報告](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports){target="_blank"}和[傳遞報告](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/ac-reports/delivery-reports){target="_blank"}。
+* [內建報告](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/analytics/reports/ac-reports/built-in-reports){target="_blank"}：如何存取這些報告，以及[全域報告](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports){target="_blank"}和[傳遞報告](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/analytics/reports/ac-reports/delivery-reports){target="_blank"}。
 * [報告最佳實務](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/best-practices){target="_blank"}：分析您的需求並最佳化報告的設計。
 * [分析母體](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/analyzing-populations/about-descriptive-analysis){target="_blank"}：使用助理建立描述性分析報告、管理報告及使用案例。
-* [建立新報告](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/custom-reports){target="_blank"}：建立自訂報告的關鍵步驟，然後[建立新報告](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report){target="_blank"}，收集資料、表格、圖表、配置、條件式內容、進階功能、屬性、存取和動作。
-* [開始使用立方體](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/cubes/gs-cubes){target="_blank"}：建立立方體和指標，並使用樞紐分析表來探索資料。
+* [建立新報告](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/analytics/reports/custom-reports){target="_blank"}：建立自訂報告的關鍵步驟，然後[建立新報告](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report){target="_blank"}，收集資料、表格、圖表、配置、條件式內容、進階功能、屬性、存取和動作。
+* [開始使用立方體](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/analytics/reports/cubes/gs-cubes){target="_blank"}：建立立方體和指標，並使用樞紐分析表來探索資料。
 
 ## Campaign v7的報告細節 {#v7-specificities}
 
@@ -71,7 +71,7 @@ Adobe Campaign可讓您使用內建報表、描述性分析、自訂報表和多
 * 當暫時退信重試成功時，速率不會變更，記錄檔為&#x200B;**已傳送**。
 * 重試失敗時，速率會降低，記錄檔為&#x200B;**失敗**。
 
-在Campaign v8中，當電子郵件回饋由電子郵件回饋服務(EFS)處理時，計算會不同。 深入瞭解[資料新鮮度與電子郵件傳遞率](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/ac-reports/built-in-reports#data-freshness){target="_blank"}。
+在Campaign v8中，當電子郵件回饋由電子郵件回饋服務(EFS)處理時，計算會不同。 深入瞭解[資料新鮮度與電子郵件傳遞率](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/analytics/reports/ac-reports/built-in-reports#data-freshness){target="_blank"}。
 
 ### 資料新鮮度 {#data-freshness}
 
