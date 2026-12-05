@@ -44,23 +44,23 @@ Campaign可讓您將資料從檔案載入資料庫，並從中擷取資料。 �
 >
 >作為從Campaign v7轉變到v8的一部分，Campaign Classic檔案集已簡化並重新組織。 Campaign v8檔案集中現在提供常見功能。 此頁面會列出這些頁面，並說明內部部署和混合部署的特定資訊。
 >
->[![影像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import-and-export-data){target="_blank"}
+>[![影像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/data/import-export/import-and-export-data){target="_blank"}
 
 ## 在Campaign v8檔案中匯入和匯出 {#v8-documentation}
 
-* [匯入和匯出資料](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import-and-export-data){target="_blank"} （Campaign v8檔案）：所有匯入和匯出頁面的概觀。
-* [使用匯入和匯出助理](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} （Campaign v8檔案）：逐步設定匯入或匯出、對應欄位、調解資料並處理錯誤。
-* [匯入範例](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import-operations-samples){target="_blank"} （Campaign v8檔案）：匯入收件者清單、新增記錄、更新、插入及擴充資料的一般範例。
-* [監視工作執行](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/monitoring-jobs-execution){target="_blank"} （Campaign v8檔案）：追蹤匯入和匯出工作、讀取其記錄檔和拒絕專案，以及瞭解其狀態。
-* [壓縮及加密檔案](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/compress-encrypt-files){target="_blank"} （Campaign v8檔案）：壓縮及加密您匯出的檔案，並解壓縮及解密您匯入的檔案。
-* [SFTP伺服器最佳實務](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/sftp-server-usage){target="_blank"} （Campaign v8檔案）：安全地使用SFTP伺服器並疑難排解連線問題。
-* [匯入和匯出最佳實務](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import-export-best-practices){target="_blank"} （Campaign v8檔案）：保持資料一致並避免常見錯誤。
+* [匯入和匯出資料](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/data/import-export/import-and-export-data){target="_blank"} （Campaign v8檔案）：所有匯入和匯出頁面的概觀。
+* [使用匯入和匯出助理](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} （Campaign v8檔案）：逐步設定匯入或匯出、對應欄位、調解資料並處理錯誤。
+* [匯入範例](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/data/import-export/import-operations-samples){target="_blank"} （Campaign v8檔案）：匯入收件者清單、新增記錄、更新、插入及擴充資料的一般範例。
+* [監視工作執行](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/data/import-export/monitoring-jobs-execution){target="_blank"} （Campaign v8檔案）：追蹤匯入和匯出工作、讀取其記錄檔和拒絕專案，以及瞭解其狀態。
+* [壓縮及加密檔案](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/data/import-export/compress-encrypt-files){target="_blank"} （Campaign v8檔案）：壓縮及加密您匯出的檔案，並解壓縮及解密您匯入的檔案。
+* [SFTP伺服器最佳實務](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/data/import-export/sftp-server-usage){target="_blank"} （Campaign v8檔案）：安全地使用SFTP伺服器並疑難排解連線問題。
+* [匯入和匯出最佳實務](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/data/import-export/import-export-best-practices){target="_blank"} （Campaign v8檔案）：保持資料一致並避免常見錯誤。
 
 ## 內部部署和混合部署專用 {#on-premise-hybrid}
 
 ### 安裝壓縮和加密公用程式 {#install-utilities}
 
-如果您安裝的Adobe Campaign是內部部署，請在應用程式伺服器上安裝您要使用的公用程式（例如GPG或GZIP）以及必要的金鑰（加密金鑰）。 然後依照[壓縮及加密檔案](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/compress-encrypt-files){target="_blank"} （Campaign v8檔案）中所述的步驟進行。
+如果您安裝的Adobe Campaign是內部部署，請在應用程式伺服器上安裝您要使用的公用程式（例如GPG或GZIP）以及必要的金鑰（加密金鑰）。 然後依照[壓縮及加密檔案](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/data/import-export/compress-encrypt-files){target="_blank"} （Campaign v8檔案）中所述的步驟進行。
 
 ### 設定前置處理命令 {#preprocessing-commands}
 
@@ -74,7 +74,7 @@ Campaign可讓您將資料從檔案載入資料庫，並從中擷取資料。 �
 
 ### 疑難排解「無法解析主機名稱」錯誤 {#resolve-host-name}
 
-當檔案傳輸失敗並出現「無法解析主機名稱」錯誤時，工作階段記錄檔和允許清單檢查會在[SFTP伺服器最佳實務](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/sftp-server-usage){target="_blank"} （Campaign v8檔案）中說明。 此外，如果您可存取Adobe Campaign伺服器，請檢查下列專案：
+當檔案傳輸失敗並出現「無法解析主機名稱」錯誤時，工作階段記錄檔和允許清單檢查會在[SFTP伺服器最佳實務](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/data/import-export/sftp-server-usage){target="_blank"} （Campaign v8檔案）中說明。 此外，如果您可存取Adobe Campaign伺服器，請檢查下列專案：
 
 1. 檢查伺服器名稱是否已新增至本機DNS伺服器。
 1. 如果是，請在Adobe Campaign伺服器上執行下列命令以取得IP位址：

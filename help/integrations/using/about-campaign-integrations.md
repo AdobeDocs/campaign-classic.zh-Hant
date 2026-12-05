@@ -108,11 +108,11 @@ Adobe Experience Cloud Identity Service （身分識別服務）提供永續性�
   </tr> 
   <tr> 
    <td> <strong>Assets</strong><br /> </td> 
-   <td> 設定此整合，將您的CX Enterprise資料庫中的資產插入到Adobe Campaign中建立的電子郵件和登入頁面中。<br /> <p><a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">深入瞭解</a>Adobe Campaign - Assets整合。 另請參閱<a href="other-v7-specificities.md#assets">內部部署和混合式細節</a>。</p><br /> </td> 
+   <td> 設定此整合，將您的CX Enterprise資料庫中的資產插入到Adobe Campaign中建立的電子郵件和登入頁面中。<br /> <p><a href="https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">深入瞭解</a>Adobe Campaign - Assets整合。 另請參閱<a href="other-v7-specificities.md#assets">內部部署和混合式細節</a>。</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>AEM Assets</strong><br /> </td> 
-   <td> 設定此整合，將您<strong>AEM Assets</strong>資料庫的資產插入到Adobe Campaign中建立的電子郵件和登入頁面中。<br /> <p><a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">深入瞭解</a>Adobe Campaign - AEM Assets整合。 另請參閱<a href="other-v7-specificities.md#assets">內部部署和混合式細節</a>。</p><br /> </td> 
+   <td> 設定此整合，將您<strong>AEM Assets</strong>資料庫的資產插入到Adobe Campaign中建立的電子郵件和登入頁面中。<br /> <p><a href="https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">深入瞭解</a>Adobe Campaign - AEM Assets整合。 另請參閱<a href="other-v7-specificities.md#assets">內部部署和混合式細節</a>。</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>Experience Cloud觸發器</strong><br /> </td> 

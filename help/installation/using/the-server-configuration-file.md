@@ -729,7 +729,7 @@ phantomjs - -ignore-ssl-errors=true '$(XTK_INSTALL_DIR)/bin/htmlToPdf.js' '-out:
 
 以下是&#x200B;**javaScript**&#x200B;節點的不同引數。 這是JavaScript解譯器的設定。
 
-如需其他資訊，請參閱[報告檔案](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/actions-on-reports#memory-allocation){target="_blank"}。
+如需其他資訊，請參閱[報告檔案](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/actions-on-reports#memory-allocation){target="_blank"}。
 
 <table> 
  <thead> 
