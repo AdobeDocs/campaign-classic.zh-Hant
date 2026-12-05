@@ -118,7 +118,7 @@ Select **[!UICONTROL Merge selected lines...]**&#x200B;將啟動兩個收件者�
 
    ![](assets/s_ncs_user_export_list_start.png)
 
-   如需如何設定匯出助理的詳細資訊，請參閱[本節](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} （Campaign v8檔案）。
+   如需如何設定匯出助理的詳細資訊，請參閱[本節](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} （Campaign v8檔案）。
 
 ## 訂閱服務 {#subscribing-to-a-service}
 

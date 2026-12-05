@@ -135,7 +135,7 @@ Adobe 持續評估產品功能，尋找應以更現代的替代方式來取代�
   </td>
   </tr>
    <td>報告<br></td>
-   <td><p>在 Adobe Flash Player 終結壽命後，量規報告和圖表轉譯引擎將不再可用。 <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report" target="_blank">瞭解更多</a></p>
+   <td><p>在 Adobe Flash Player 終結壽命後，量規報告和圖表轉譯引擎將不再可用。 <a href="https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report" target="_blank">瞭解更多</a></p>
   </tr>
   <tr>  
    <td>傳真管道<br></td>

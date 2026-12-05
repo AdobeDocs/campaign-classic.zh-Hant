@@ -77,7 +77,7 @@ ht-degree: 1%
 
 ## 資產 {#assets}
 
-如需如何使用此功能的詳細資訊，請參閱[Campaign v8檔案](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets){target="_blank"}。
+如需如何使用此功能的詳細資訊，請參閱[Campaign v8檔案](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/connect/configuring-access-to-assets){target="_blank"}。
 
 以下是內部部署和混合部署的特性：
 
@@ -87,7 +87,7 @@ ht-degree: 1%
 
 1. 建立新電子郵件或新登陸頁面。
 
-   如果您使用Adobe Experience Manager資產庫的資產，請使用在[設定整合](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets#integrating-with-aem-assets){target="_blank"}時建立的傳遞範本（Campaign v8檔案）。
+   如果您使用Adobe Experience Manager資產庫的資產，請使用在[設定整合](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/connect/configuring-access-to-assets#integrating-with-aem-assets){target="_blank"}時建立的傳遞範本（Campaign v8檔案）。
 
    如果您沒有此特定範本，請確定在傳遞&#x200B;**Properties**&#x200B;中，**[!UICONTROL Content editing mode]** （**[!UICONTROL Advanced]**&#x200B;索引標籤）已設定為&#x200B;**DCE**，並且已提供您要用來存取AEM Assets資源程式庫的AEM外部帳戶。
 
@@ -107,7 +107,7 @@ ht-degree: 1%
 
 1. 在開啟的選取範圍視窗中，選取影像，然後確認。
 
-   可用的影像來自您的Adobe Experience Cloud資料庫或AEM Assets資料庫，視您的Adobe Campaign執行個體的設定方式而定。 請參閱[設定Assets的存取權](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets){target="_blank"} （Campaign v8檔案）區段。
+   可用的影像來自您的Adobe Experience Cloud資料庫或AEM Assets資料庫，視您的Adobe Campaign執行個體的設定方式而定。 請參閱[設定Assets的存取權](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/connect/configuring-access-to-assets){target="_blank"} （Campaign v8檔案）區段。
 
    ![](assets/dam_shared_image_selection.png)
 
