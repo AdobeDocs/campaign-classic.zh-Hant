@@ -49,22 +49,22 @@ ht-degree: 5%
 
 在Campaign v8檔案&#x200B;**中瞭解建立及傳送SMS傳遞**&#x200B;的關鍵步驟：
 
-* [建立SMS傳遞](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/create-sms){target="_blank"}：瞭解如何建立SMS傳遞。
-* [定義內容](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/sms-content){target="_blank"}：瞭解如何定義及個人化SMS傳遞的內容。
-* [Select對象](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/sms-audience){target="_blank"}：瞭解如何設定SMS傳送的對象。
-* [傳送SMS校樣](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/sms-proofs){target="_blank"}：瞭解如何傳送SMS傳遞的校樣。
-* [傳送給對象](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/sms-send){target="_blank"}：瞭解如何傳送SMS傳送給對象。
+* [建立SMS傳遞](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/sms/create-sms){target="_blank"}：瞭解如何建立SMS傳遞。
+* [定義內容](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/sms/sms-content){target="_blank"}：瞭解如何定義及個人化SMS傳遞的內容。
+* [Select對象](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/sms/sms-audience){target="_blank"}：瞭解如何設定SMS傳送的對象。
+* [傳送SMS校樣](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/sms/sms-proofs){target="_blank"}：瞭解如何傳送SMS傳遞的校樣。
+* [傳送給對象](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/sms/sms-send){target="_blank"}：瞭解如何傳送SMS傳送給對象。
 
 
 >[!TAB 簡訊通道設定]
 
 請參閱這些頁面，瞭解如何在Campaign v8檔案&#x200B;**中設定SMS頻道**：
 
-* [SMS傳送設定](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/config-sms/sms-delivery-settings){target="_blank"}：瞭解如何設定SMS傳送。
-* [SMPP外部帳戶設定](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/config-sms/smpp-external-account){target="_blank"}：瞭解如何設定SMPP外部帳戶。
-* [驗證SMPP連線](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/config-sms/smpp-connection){target="_blank"}：瞭解如何驗證SMPP連線。
-* [中間來源基礎架構](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/config-sms/sms-mid-sourcing){target="_blank"}：瞭解如何在中間來源基礎架構中設定SMS傳遞。
-* [SMPP聯結器說明](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/config-sms/smpp-connector-delivery){target="_blank"}：瞭解傳遞中SMPP聯結器的設定。
+* [SMS傳送設定](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/sms/config-sms/sms-delivery-settings){target="_blank"}：瞭解如何設定SMS傳送。
+* [SMPP外部帳戶設定](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/sms/config-sms/smpp-external-account){target="_blank"}：瞭解如何設定SMPP外部帳戶。
+* [驗證SMPP連線](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/sms/config-sms/smpp-connection){target="_blank"}：瞭解如何驗證SMPP連線。
+* [中間來源基礎架構](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/sms/config-sms/sms-mid-sourcing){target="_blank"}：瞭解如何在中間來源基礎架構中設定SMS傳遞。
+* [SMPP聯結器說明](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/sms/config-sms/smpp-connector-delivery){target="_blank"}：瞭解傳遞中SMPP聯結器的設定。
 
 
 >[!ENDTABS]
