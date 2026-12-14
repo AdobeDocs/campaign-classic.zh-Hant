@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: 關於自訂收件者表格
+title: 使用自訂收件者表格
 description: 關於自訂收件者表格
 feature: Configuration, Custom Resources
 role: User, Developer
@@ -33,10 +33,10 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: fbec0d30371fa85a6a3097c79dc25eff5652fd1c
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
-source-wordcount: '374'
-ht-degree: 3%
+source-wordcount: '375'
+ht-degree: 4%
 ---
 
 # 使用自訂收件者表格{#about-custom-recipient-table}
@@ -47,16 +47,16 @@ Adobe Campaign提供內建的收件者表格，內建函式和程式可連結至
 >
 >作為從Campaign v7轉變到v8的一部分，Campaign Classic檔案集已簡化並重新組織。 Campaign v8檔案集中現在提供常見功能。 此頁面列出說明如何使用自訂收件者表格的頁面。
 >
->[![影像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"}
+>[![影像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"}
 
 ## 在Campaign v8檔案中使用自訂收件者表格 {#v8-documentation}
 
-* [使用自訂收件者表格](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"} （Campaign v8檔案）：原則、優點、建議和限制。
-* [結構描述特性](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/developer/schemas-forms/schema-characteristics){target="_blank"} （Campaign v8檔案）：自訂收件者表格所需的結構描述。
-* [目標對應](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"} （Campaign v8檔案）：建立連結至自訂表格和目標對應的結構描述。
-* [設定介面](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/developer/schemas-forms/configuring-the-interface){target="_blank"} （Campaign v8檔案）：設定主控台以使用自訂表格。
-* [種子地址](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"} （Campaign v8檔案）：將種子地址與自訂表格搭配使用。
-* [建立篩選器](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/developer/schemas-forms/creating-filters){target="_blank"} （Campaign v8檔案）：為自訂表格建立預先定義的篩選器。
-* [使用工作流程建立設定檔清單](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/developer/schemas-forms/creating-a-profile-list-with-a-workflow){target="_blank"} （Campaign v8檔案）：使用目標工作流程建立清單。
-* [管理工作流程](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/developer/schemas-forms/managing-workflows){target="_blank"} （Campaign v8檔案）：讓您的工作流程以自訂表格為基礎。
-* [管理報告](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/developer/schemas-forms/managing-reports){target="_blank"} （Campaign v8檔案）：調整依賴預設收件者表格的報告。
+* [使用自訂收件者表格](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"} （Campaign v8檔案）：原則、優點、建議和限制。
+* [結構描述特性](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/schema-characteristics){target="_blank"} （Campaign v8檔案）：自訂收件者表格所需的結構描述。
+* [目標對應](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"} （Campaign v8檔案）：建立連結至自訂表格和目標對應的結構描述。
+* [設定介面](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/configuring-the-interface){target="_blank"} （Campaign v8檔案）：設定主控台以使用自訂表格。
+* [種子地址](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"} （Campaign v8檔案）：將種子地址與自訂表格搭配使用。
+* [建立篩選器](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/creating-filters){target="_blank"} （Campaign v8檔案）：為自訂表格建立預先定義的篩選器。
+* [使用工作流程建立設定檔清單](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/creating-a-profile-list-with-a-workflow){target="_blank"} （Campaign v8檔案）：使用目標工作流程建立清單。
+* [管理工作流程](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/managing-workflows){target="_blank"} （Campaign v8檔案）：讓您的工作流程以自訂表格為基礎。
+* [管理報告](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/managing-reports){target="_blank"} （Campaign v8檔案）：調整依賴預設收件者表格的報告。

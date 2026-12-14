@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: CRM聯結器
+title: CRM 連接器
 description: 開始使用Campaign中的CRM聯結器
 feature: Microsoft CRM Integration, Salesforce Integration
 audience: platform
@@ -38,14 +38,12 @@ subfeature_v2:
 topic_v2:
   - id: df401a2a-327d-468c-a5e4-b7b7ccd071a0
     internal-label: Data integration
-source-git-commit: 75d65377f93a40be104f7ec817e6a7609cccaf93
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
 source-wordcount: '149'
-ht-degree: 44%
+ht-degree: 47%
 ---
-# CRM聯結器{#crm-connectors}
-
-
+# CRM 連接器{#crm-connectors}
 
 ## 開始使用 CRM 連接器 {#about-crm-connectors}
 
@@ -56,7 +54,7 @@ Adobe Campaign 提供各種 CRM 連接器，用於將您的 Adobe Campaign 平�
 >[!NOTE]
 >
 >* 此功能可透過&#x200B;**CRM聯結器**&#x200B;專用套件在Adobe Campaign中使用。
->* 若要進一步瞭解CRM聯結器，以及如何連線至Microsoft Dynamics和Salesforce，請參閱[Campaign v8檔案](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/connect/ac-crm/crm){target=_blank}。
+>* 若要進一步瞭解CRM聯結器，以及如何連線至Microsoft Dynamics和Salesforce，請參閱[Campaign v8檔案](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-crm/crm){target=_blank}。
 
 <!--
 ### Compatible systems {#compatible-crm-systems-and-limitations}

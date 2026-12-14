@@ -45,7 +45,7 @@ topic_v2:
     internal-label: Implementation
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 586c6688e2abd3b6e55389bd1fa219d2c596d07d
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
 source-wordcount: '1446'
 ht-degree: 1%
@@ -144,7 +144,7 @@ No, there is no extra fee associated with the upgrade process to enable the use 
 >
 >Enhanced MTA會符合SMTP退回資格，並以對應至Campaign退回原因和資格的退回代碼形式將該資格傳送回Campaign。
 
-如需退信資格的詳細資訊，請參閱[本節](delivery-failures-quarantine.md#bounce-mail-qualification)。
+如需退信資格的詳細資訊，請參閱[本節](delivery-failures-quarantine.md#bounce-mail-qualification-management)。
 
 ### 傳遞
 
@@ -154,7 +154,7 @@ No, there is no extra fee associated with the upgrade process to enable the use 
 
 Campaign傳送輸送量圖表將不再顯示傳送給電子郵件收件者的輸送量。 該圖表現在會顯示從Campaign轉送訊息至Enhanced MTA的輸送量速度。
 
-如需傳遞輸送量的詳細資訊，請參閱[本節](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#delivery-throughput){target="_blank"} （Campaign v8檔案）。
+如需傳遞輸送量的詳細資訊，請參閱[本節](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#delivery-throughput){target="_blank"} （Campaign v8檔案）。
 
 ### 重試次數
 
@@ -175,17 +175,17 @@ Campaign不再使用傳送中的重試設定。 軟退信重試次數和兩次�
 ### DKIM簽署
 
 DKIM (DomainKeys Indified Mail)電子郵件驗證簽署是由Enhanced MTA完成。 原生Campaign MTA的DKIM簽署功能將會在Enhanced MTA升級過程中，於網域管理表格內關閉。
-如需DKIM的詳細資訊，請參閱[Adobe傳遞能力最佳實務指南](https://experienceleague.adobe.com/docs/deliverability-learn/deliverability-best-practice-guide/transition-process/infrastructure.html?lang=zh-Hant#authentication)。
+如需DKIM的詳細資訊，請參閱[Adobe傳遞能力最佳實務指南](https://experienceleague.adobe.com/docs/deliverability-learn/deliverability-best-practice-guide/transition-process/infrastructure.html#authentication)。
 
 ### 傳遞成功報告
 
-在電子郵件傳遞[儀表板](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/monitor/delivery-dashboard){target="_blank"}的&#x200B;**[!UICONTROL Summary]**&#x200B;檢視中，**[!UICONTROL Success]**&#x200B;百分比從100%開始，然後在傳遞[有效期間](communication-channels.md)內逐步下降，因為軟跳出和硬跳出會從Enhanced MTA回報回Campaign。
+在電子郵件傳遞[儀表板](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/monitor/delivery-dashboard){target="_blank"}的&#x200B;**[!UICONTROL Summary]**&#x200B;檢視中，**[!UICONTROL Success]**&#x200B;百分比從100%開始，然後在傳遞[有效期間](communication-channels.md)內逐步下降，因為軟跳出和硬跳出會從Enhanced MTA回報回Campaign。
 
-事實上，一旦訊息成功從Campaign轉送至Enhanced MTA，在[傳送記錄檔](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/monitor/delivery-dashboard#delivery-logs-and-history){target="_blank"}中，所有訊息都會顯示為&#x200B;**[!UICONTROL Sent]**。 除非或直到該訊息的[跳出](delivery-failures-quarantine.md#delivery-failure-types-and-reasons)從Enhanced MTA傳回Campaign，否則它們會維持該狀態。
+事實上，一旦訊息成功從Campaign轉送至Enhanced MTA，在[傳送記錄檔](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/monitor/delivery-dashboard#delivery-logs-and-history){target="_blank"}中，所有訊息都會顯示為&#x200B;**[!UICONTROL Sent]**。 除非或直到該訊息的[跳出](delivery-failures-quarantine.md#understanding-delivery-failures)從Enhanced MTA傳回Campaign，否則它們會維持該狀態。
 
 當硬退信從Enhanced MTA回傳時，其狀態會從&#x200B;**[!UICONTROL Sent]**&#x200B;變更為&#x200B;**[!UICONTROL Failed]**，而&#x200B;**[!UICONTROL Success]**&#x200B;百分比會因此減少。
 
-當從Enhanced MTA回報軟退信時，訊息仍顯示為&#x200B;**[!UICONTROL Sent]**，且&#x200B;**[!UICONTROL Success]**&#x200B;百分比尚未更新。 然後，軟退信會在整個傳遞有效期內重試[&#128279;](delivery-failures-quarantine.md#retries-after-a-delivery-temporary-failure)：
+當從Enhanced MTA回報軟退信時，訊息仍顯示為&#x200B;**[!UICONTROL Sent]**，且&#x200B;**[!UICONTROL Success]**&#x200B;百分比尚未更新。 然後，軟退信會在整個傳遞有效期內重試[](communication-channels.md)：
 
 * 如果在有效期間結束前重試成功，則訊息狀態會維持為&#x200B;**[!UICONTROL Sent]**，**[!UICONTROL Success]**&#x200B;百分比會維持不變。
 

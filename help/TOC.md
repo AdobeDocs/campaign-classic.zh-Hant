@@ -8,9 +8,9 @@ user-guide-description: Adobe Campaign Classic v7 產品文件。
 sub-product: adobe campaign classic
 type: Documentation
 nudge: false
-source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
-source-wordcount: '1129'
+source-wordcount: '1014'
 ht-degree: 99%
 ---
 
@@ -47,8 +47,7 @@ ht-degree: 99%
     + 原生驗證 (舊版) {#native}
       + [建立及管理操作者](platform/using/access-management-operators.md)
       + [建立和管理群組](platform/using/access-management-groups.md)
-  + CRM 連接器 {#connectors}
-    + [開始使用 CRM 連接器](platform/using/crm-connectors.md)
+  + [CRM 連接器](platform/using/crm-connectors.md)
 + 安裝與設定 {#installing-campaign-classic}
   + 架構原則 {#architecture-and-hosting-models}
     + [一般架構](installation/using/general-architecture.md)
@@ -244,8 +243,7 @@ ht-degree: 99%
     + [資料方案結構](configuration/using/structure-of-a-data-schema.md)
     + [重新產生結構描述](configuration/using/regenerating-schemas.md)
     + [結構描述版本範例](configuration/using/examples-of-schemas-edition.md)
-  + 輸入表單 {#input-forms}
-    + [編輯表單](configuration/using/editing-forms.md)
+  + [輸入表單](configuration/using/editing-forms.md)
   + API {#api}
     + [關於 Web 服務](configuration/using/about-web-services.md)
     + [Web 服務呼叫](configuration/using/web-service-calls.md)
@@ -257,8 +255,7 @@ ht-degree: 99%
   + 導覽階層 {#navigation-hierarchy}
     + [設定探索工具階層](configuration/using/configuration.md)
     + [編輯探索工具階層](configuration/using/edition.md)
-  + 使用自訂收件者表格 {#use-a-custom-recipient-table}
-    + [關於自訂收件者表格](configuration/using/about-custom-recipient-table.md)
+  + [使用自訂收件者表格](configuration/using/about-custom-recipient-table.md)
   + 設定網路追蹤 {#setting-up-web-tracking}
     + [關於網路追蹤](configuration/using/about-web-tracking.md)
     + [網路追蹤模式](configuration/using/web-tracking-mode.md)
@@ -274,6 +271,7 @@ ht-degree: 99%
   + {hide-from-toc}[傳遞設定 - 隱藏](delivery/using/delivery-settings.md)
   + [傳送電子郵件](delivery/using/about-email-channel.md)
   + 傳送簡訊 {#sending-messages-on-mobiles}
+    + [關於簡訊訊息](delivery/using/about-sms-channel.md)
     + 設定簡訊頻道 {#sms-set-up}
       + [在獨立執行個體上設定簡訊](delivery/using/sms-set-up.md)
       + [在中間來源基礎結構上設定簡訊](delivery/using/sms-set-up-mid.md)
@@ -284,28 +282,10 @@ ht-degree: 99%
   + 傳送推播通知 {#sending-push-notifications}
     + {hide-from-toc}[疑難排解 - 隱藏](delivery/using/push-troubleshooting.md)
   + [傳送直接郵件](delivery/using/about-direct-mail-channel.md)
-  + 個人化傳遞 {#personalizing-deliveries}
-    + [關於個人化](delivery/using/about-personalization.md)
-  + 使用種子地址 {#using-seed-addresses}
-    + [使用實例：依條件選取種子地址](delivery/using/use-case-selecting-seed-addresses-on-criteria.md)
-    + [使用實例：設定欄位替代](delivery/using/use-case-configuring-the-field-substitution.md)
-  + A/B 測試 {#a-b-testing}
-    + [開始使用 A/B 測試](delivery/using/get-started-a-b-testing.md)
-    + [設定 A/B 測試](delivery/using/configuring-a-b-testing.md)
-    + 使用案例 {#use-case}
-      + [關於此使用實例](delivery/using/a-b-testing-use-case.md)
-      + [建立目標定位工作流程](delivery/using/a-b-testing-uc-targeting-workflow.md)
-      + [設定群體樣本](delivery/using/a-b-testing-uc-population-samples.md)
-      + [建立傳遞範本](delivery/using/a-b-testing-uc-delivery-templates.md)
-      + [設定傳遞](delivery/using/a-b-testing-uc-configuring-deliveries.md)
-      + [建立指令碼](delivery/using/a-b-testing-uc-script.md)
-      + [定義最終傳遞](delivery/using/a-b-testing-uc-final-delivery.md)
-      + [開始工作流程](delivery/using/a-b-testing-uc-start-workflow.md)
-      + [分析結果](delivery/using/a-b-testing-uc-analyzing.md)
-  + 服務與訂閱 {#subscriptions-and-referrals}
-    + [關於服務與訂閱](delivery/using/about-services-and-subscriptions.md)
-    + [管理訂閱](delivery/using/managing-subscriptions.md)
-    + [病毒式行銷及社交行銷](delivery/using/viral-and-social-marketing.md)
+  + [個人化傳遞](delivery/using/about-personalization.md)
+  + [使用種子地址](delivery/using/about-seed-addresses.md)
+  + [A/B 測試](delivery/using/about-a-b-testing.md)
+  + [服務與訂閱](delivery/using/about-services-and-subscriptions.md)
   + 監視傳遞 {#monitoring-deliveries}
     + [監視傳遞效能](delivery/using/about-delivery-monitoring.md)
     + [追蹤訊息](delivery/using/about-message-tracking.md)
@@ -316,29 +296,17 @@ ht-degree: 99%
     + [什麼是傳遞性](delivery/using/about-deliverability.md)
     + [收件匣轉譯](delivery/using/inbox-rendering.md)
     + [疑難排解](delivery/using/deliverability-faq.md)
-  + 內容管理模組 {#content-management}
-    + [關於內容管理](delivery/using/about-content-management.md)
-    + [內容管理員資源與原則](delivery/using/content-manager-resources-and-principles.md)
-    + [使用實例：建立內容管理](delivery/using/use-case-creating-content-management.md)
-    + [資料結構描述](delivery/using/data-schemas.md)
-    + [輸入表單](delivery/using/input-forms.md)
-    + [格式](delivery/using/formatting.md)
-    + [發佈範本](delivery/using/publication-templates.md)
-    + [使用內容範本](delivery/using/using-a-content-template.md)
-    + [豐富內容](delivery/using/enriching-content.md)
-    + [透過工作流程自動化](delivery/using/automating-via-workflows.md)
+  + [內容管理模組](delivery/using/content-management-module.md)
 + 交易型傳訊 {#transactional-messaging}
   + [開始使用交易型訊息](message-center/using/about-transactional-messaging.md)
   + 設定交易型訊息 {#configure-transactional-messaging}
     + [異動訊息傳送架構](message-center/using/transactional-messaging-architecture.md)
     + [設定執行個體](message-center/using/configuring-instances.md)
     + [其他設定](message-center/using/additional-configurations.md)
-  + 訊息範本 {#message-templates}
-    + [測試訊息範本](message-center/using/testing-message-templates.md)
+  + [訊息範本](message-center/using/testing-message-templates.md)
   + [使用案例](message-center/using/transactional-email-with-attachments.md)
 + 管理產品建議 {#managing-offers}
-  + 開始互動 {#interaction-overview}
-    + [互動與產品建議管理](interaction/using/interaction-and-offer-management.md)
+  + [開始互動](interaction/using/interaction-and-offer-management.md)
   + 進階參數 {#advanced-parameters}
     + [使用進階參數](interaction/using/using-advanced-parameters.md)
     + [其他資料](interaction/using/additional-data.md)
@@ -357,8 +325,7 @@ ht-degree: 99%
     + [開始使用 Adobe Analytics 連接器](integrations/using/gs-aa.md)
     + [Adobe Analytics 連接器佈建](integrations/using/adobe-analytics-provisioning.md)
   + [其他v7整合特性](integrations/using/other-v7-specificities.md)
-+ 整合社交媒體 {#integrating-with-social-media}
-  + [關於社交行銷](social/using/about-social-marketing.md)
++ [整合社交媒體](social/using/about-social-marketing.md)
 + 技術說明 {#technotes}
   + [硬體尺寸建議](technotes/using/hardware-sizing.md)
   + [使用增強的 MTA 傳送](delivery/using/sending-with-enhanced-mta.md)

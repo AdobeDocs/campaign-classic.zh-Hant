@@ -32,9 +32,9 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
-source-wordcount: '752'
+source-wordcount: '778'
 ht-degree: 23%
 ---
 # 更新資料{#updating-data}
@@ -47,7 +47,7 @@ ht-degree: 23%
 
 ## 設定自動更新 {#setting-up-an-automatic-update}
 
-可透過工作流程設定自動更新。 有關更多資訊，請參閱[Campaign v8 文件](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/update-data.html?lang=zh-Hant){target="_blank"}。
+可透過工作流程設定自動更新。 有關更多資訊，請參閱[Campaign v8 文件](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/update-data.html){target="_blank"}。
 
 ## 執行大量更新 {#performing-a-mass-update}
 
@@ -122,7 +122,7 @@ Select **[!UICONTROL Merge selected lines...]**&#x200B;將啟動兩個收件者�
 
 ## 訂閱服務 {#subscribing-to-a-service}
 
-大多數情況下，收件者會透過專屬的登陸頁面訂閱電子報，如[本節](../../delivery/using/managing-subscriptions.md)所述。 不過，篩選的收件者的設定檔可以手動訂閱服務（電子報或病毒式服務）。 操作步驟：
+大多數情況下，收件者會透過專屬的登陸頁面訂閱電子報，如[本節](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}所述。 不過，篩選的收件者的設定檔可以手動訂閱服務（電子報或病毒式服務）。 操作步驟：
 
 1. 選取您想要訂閱服務的收件者，然後按一下滑鼠右鍵。
 1. 選取 **[!UICONTROL Actions > Subscribe selection to a service]**。
@@ -152,4 +152,4 @@ Select **[!UICONTROL Merge selected lines...]**&#x200B;將啟動兩個收件者�
 
 >[!NOTE]
 >
->如需建立和設定資訊服務的詳細資訊，請參閱[本頁面](../../delivery/using/managing-subscriptions.md)。
+>如需建立和設定資訊服務的詳細資訊，請參閱[本頁面](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}。
