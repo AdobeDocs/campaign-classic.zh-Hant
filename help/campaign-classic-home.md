@@ -127,13 +127,13 @@ Campaign v8 文件中記載的內容已從 v7 文件中移除。 使用此表格
 | 建立和傳送即時傳遞 | [建立訊息](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/create-message){target="_blank"} |
 | 報表、描述性分析和立方體 | [開始使用報告](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/analytics/reports/gs-reporting){target="_blank"} |
 | A/B 測試 | [開始使用A/B測試](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/get-started-a-b-testing){target="_blank"} |
-| 種子地址 | [種子地址](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"} |
+| 種子地址 | [種子地址](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"} |
 | 服務與訂閱 | [管理訂閱](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"} |
 | 內容管理模組 | [關於內容管理](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/about-content-management){target="_blank"} |
 | 權限 | [開始使用權限](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/permissions/gs-permissions){target="_blank"} |
 | 輸入表單 | [開始使用輸入表單](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"} |
-| 方案和資料模型 | [使用結構描述](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/schemas){target="_blank"} |
-| 隱私權與同意 | [隱私權管理](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security){target="_blank"} |
+| 方案和資料模型 | [使用結構描述](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/developer/schemas-forms/schemas){target="_blank"} |
+| 隱私權與同意 | [隱私權管理](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/privacy/security){target="_blank"} |
 
 ## 其他資源
 
