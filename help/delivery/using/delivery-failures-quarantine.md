@@ -41,7 +41,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d7e5f68c0d2e0b94fd5cfdf2981bed29f33d9f62
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
 source-wordcount: '1721'
 ht-degree: 2%
@@ -57,7 +57,7 @@ ht-degree: 2%
 >
 >此頁面記錄了&#x200B;**Campaign Classic v7的特定設定**，用於混合部署和內部部署中的退信和隔離管理。
 
-## 瞭解傳遞故障
+## 瞭解傳遞故障 {#understanding-delivery-failures}
 
 如需常見的傳送失敗概念、錯誤型別和疑難排解指南，請參閱[Campaign v8瞭解傳送失敗檔案](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/monitor/delivery-failures){target="_blank"}。
 
@@ -73,7 +73,7 @@ ht-degree: 2%
 
 >[!NOTE]
 >
->對於Campaign v8受管理的Cloud Services使用者，彈回信箱設定是由Adobe執行和管理。 不需要設定。
+>對於Campaign v8 Managed Cloud Services使用者，彈回信箱設定是由Adobe執行和管理。 不需要設定。
 
 ### 彈回郵件資格管理 {#bounce-mail-qualification-management}
 
@@ -143,7 +143,7 @@ Adobe Campaign會篩選此郵件以刪除變數內容（例如ID、日期、電�
 <!--![](assets/tech_quarant_domain_rules_02.png)-->
 
 * 您可以選擇是否啟用某些識別標準和加密金鑰來檢查網域名稱，例如&#x200B;**寄件者識別碼**、**網域金鑰**、**DKIM**&#x200B;和&#x200B;**S/MIME**。
-* **SMTP轉送**&#x200B;引數可讓您為特定網域設定轉送伺服器的IP位址和連線埠。 如需詳細資訊，請參閱[本章節](../../installation/using/configuring-campaign-server.md#smtp-relay)。
+* **SMTP轉送**&#x200B;引數可讓您為特定網域設定轉送伺服器的IP位址和連線埠。 如需詳細資訊，請參閱[本章節](../../installation/using/configuring-campaign-server.md)。
 
 如果您的郵件在寄件者地址中顯示&#x200B;**[!UICONTROL on behalf of]**，請確定不要使用&#x200B;**寄件者識別碼**&#x200B;簽署電子郵件，這是Microsoft過時的專有電子郵件驗證標準。 如果&#x200B;**[!UICONTROL Sender ID]**&#x200B;選項已啟用，請取消核取相對應的方塊並聯絡[Adobe客戶服務](https://helpx.adobe.com/tw/enterprise/admin-guide.html/enterprise/using/support-for-experience-cloud.ug.html)。 您的傳遞能力不受影響。
 
@@ -167,7 +167,7 @@ Adobe Campaign會篩選此郵件以刪除變數內容（例如ID、日期、電�
 
 >[!NOTE]
 >
->對於Campaign v8受管理的Cloud Services使用者，MX規則和電子郵件流程管理是由Adobe作為受管理基礎結構的一部分進行管理。 如果您需要針對特定使用案例調整MX設定，請聯絡Adobe客戶服務。
+>對於Campaign v8 Managed Cloud Services使用者，MX規則和電子郵件流程管理是由Adobe作為受管理基礎結構的一部分進行管理。 如果您需要針對特定使用案例調整MX設定，請聯絡Adobe客戶服務。
 
 ## 隔離管理 {#quarantine-management}
 
@@ -195,7 +195,7 @@ Adobe Campaign會篩選此郵件以刪除變數內容（例如ID、日期、電�
 
 >[!NOTE]
 >
->對於Campaign v8受管理的Cloud Services使用者，重試設定和錯誤臨界值由Adobe根據IP效能和網域信譽進行管理。 不需要設定。
+>對於Campaign v8 Managed Cloud Services使用者，重試設定和錯誤臨界值由Adobe根據IP效能和網域信譽進行管理。 不需要設定。
 
 ### 資料庫清除工作流程 {#database-cleanup-workflow}
 
@@ -215,7 +215,7 @@ Adobe Campaign會篩選此郵件以刪除變數內容（例如ID、日期、電�
 
 >[!NOTE]
 >
->對於Campaign v8受管理的Cloud Services使用者，資料庫清理工作流程會由Adobe監控和管理。
+>對於Campaign v8 Managed Cloud Services使用者，資料庫清理工作流程會由Adobe監控和管理。
 
 ### 推播通知隔離細節 {#push-quarantine-specifics}
 

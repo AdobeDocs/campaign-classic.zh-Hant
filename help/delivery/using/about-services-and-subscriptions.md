@@ -1,8 +1,7 @@
 ---
 product: campaign
-title: 關於服務與訂閱
+title: 服務與訂閱
 description: 開始使用Adobe Campaign中的服務和訂閱
-badge-v8: label="Also applies to v8" type="Positive" tooltip="Also applies to Campaign v8"
 feature: Subscriptions
 role: User
 exl-id: eb72f19a-7669-4596-bf9b-8c0ce22b67bf
@@ -35,17 +34,35 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 3e213ecc670d5a3cb8299c092ccbb5303858327d
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
-source-wordcount: '159'
-ht-degree: 5%
+source-wordcount: '219'
+ht-degree: 3%
 ---
-# 關於服務與訂閱{#about-services-and-subscriptions}
+# 服務與訂閱{#about-services-and-subscriptions}
 
-Adobe Campaign可讓您建立和管理電子報等資訊服務，並管理這些服務的訂閱。 數個服務可並行定義，例如：特定產品類別、網站主題或區域的專業電子報、各種警報訊息型別的訂閱和即時通知。 請參閱[管理訂閱](managing-subscriptions.md)。
-
-您也可以讓您的傳遞收件者與其社交或專業網路的成員共用。 若要這麼做，請將相關連結插入您的傳送中。 接著，您就可以追蹤此共用程式，以及相關頁面的造訪次數。 如需詳細資訊，請參閱[病毒式行銷及社交行銷](viral-and-social-marketing.md)。
+Adobe Campaign可讓您建立和管理電子報等資訊服務，並管理這些服務的訂閱。 數個服務可並行定義，例如：特定產品類別、網站主題或區域的專業電子報、各種警報訊息型別的訂閱和即時通知。
 
 >[!NOTE]
 >
->此功能作為Adobe Campaign的標準提供。 選用的應用程式「社交行銷」可讓您透過Facebook和X （先前稱為Twitter）聯絡客戶和潛在客戶。
+>作為從Campaign v7轉變到v8的一部分，Campaign Classic檔案集已簡化並重新組織。 Campaign v8檔案集中現在提供常見功能。
+
+>[!BEGINTABS]
+
+>[!TAB 服務與訂閱檔案]
+
+若要進一步瞭解服務與訂閱，請參閱[Campaign v8檔案](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target=_blank}。
+
+
+[![影像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}
+
+
+>[!TAB 訂閱與共用]
+
+在Campaign v8檔案&#x200B;**中瞭解如何管理服務、訂閱和共用您的傳遞**：
+
+* [管理訂閱](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}：建立和管理資訊服務並管理訂閱。
+* [病毒式行銷及社交行銷](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/viral-and-social-marketing){target="_blank"}：讓收件者與其網路共用您的傳遞，並追蹤共用。
+
+
+>[!ENDTABS]

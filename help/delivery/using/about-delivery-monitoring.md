@@ -45,7 +45,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 586c6688e2abd3b6e55389bd1fa219d2c596d07d
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
 source-wordcount: '1002'
 ht-degree: 3%
@@ -111,8 +111,8 @@ ht-degree: 3%
 **對於內部部署安裝**，以下是傳遞能力監視的其他准則：
 
 * 定期檢查整個平台的[傳遞輸送量](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#delivery-throughput){target="_blank"} （Campaign v8檔案），以確認其是否與原始設定一致。
-* 檢查傳遞範本中的[重試](delivery-failures-quarantine.md#retries-after-a-delivery-temporary-failure)是否已正確設定（重試期間為30分鐘，重試次數超過20次）。
-* 定期確認[退信](delivery-failures-quarantine.md#bounce-mail-management)信箱可存取，且帳戶不會過期。
+* 檢查傳遞範本中的[重試](communication-channels.md)是否已正確設定（重試期間為30分鐘，重試次數超過20次）。
+* 定期確認[退信](delivery-failures-quarantine.md#bounce-mail-config)信箱可存取，且帳戶不會過期。
 * 檢查可從[傳遞儀表板](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/monitor/delivery-dashboard){target="_blank"}存取的每個傳遞輸送量，以確保其與傳遞內容的有效性一致（例如，「Flash銷售」應在幾分鐘內傳遞，而非幾天）。
 * 使用波段時，請確認每個波段都有足夠的時間完成，才能觸發下一個波段。
 * 檢查錯誤數目和新的[隔離](delivery-failures-quarantine.md)是否與其他傳遞一致。
@@ -122,7 +122,7 @@ ht-degree: 3%
 
 在&#x200B;**混合/內部部署**&#x200B;上遇到傳遞問題時，可執行特定動作：
 
-* [傳遞能力問題](../../production/using/performance-and-throughput-issues.md#deliverability_issues)
+* [傳遞能力問題](../../production/using/performance-and-throughput-issues.md#deliverability-issues)
 * [影像顯示問題](../../production/using/image-display-issues.md)
 * [傳遞效能問題](delivery-performance-troubleshooting.md)
 * [暫存檔案問題](../../production/using/temporary-files.md) — 僅限&#x200B;*內部部署客戶*

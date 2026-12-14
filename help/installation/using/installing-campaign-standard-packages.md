@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Optimization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
-source-wordcount: '1480'
+source-wordcount: '1493'
 ht-degree: 8%
 ---
 # 安裝Campaign Classic內建套件{#installing-campaign-standard-packages}
@@ -158,7 +158,7 @@ ht-degree: 8%
   </tr> 
   <tr> 
    <td> 內容管理員<br /> </td> 
-   <td> 建立週期性電子報或網站，然後驗證並發佈您的訊息。 <a href="../../delivery/using/about-content-management.md">深入瞭解</a> <br /> </td> 
+   <td> 建立週期性電子報或網站，然後驗證並發佈您的訊息。 <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/about-content-management" target="_blank">深入瞭解</a> <br /> </td> 
    <td> </td>
   </tr> 
   <tr> 

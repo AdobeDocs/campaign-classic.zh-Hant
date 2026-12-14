@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: 測試異動訊息範本
+title: 訊息範本
 description: 瞭解如何管理異動訊息中的種子地址，以便在Adobe Campaign Classic中預覽和測試它們
 feature: Transactional Messaging, Message Center, Templates
 audience: message-center
@@ -26,12 +26,12 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
-source-wordcount: '298'
-ht-degree: 1%
+source-wordcount: '294'
+ht-degree: 2%
 ---
-# 測試異動訊息範本 {#testing-message-templates}
+# 訊息範本{#testing-message-templates}
 
 在您的[訊息範本](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/real-time/transactional-template){target="_blank"} （Campaign v8檔案）準備就緒後，請依照下列步驟預覽及測試。
 
@@ -51,7 +51,7 @@ ht-degree: 1%
 
 此資訊可讓您使用個人化標籤來個人化訊息內容(如需詳細資訊，請參閱[建立訊息內容](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/real-time/transactional-template#create-message-content){target="_blank"} （Campaign v8檔案）。
 
-1. 選取異動訊息範本。
+1. Select異動訊息範本。
 
 1. 在範本中，按一下「**[!UICONTROL Seed addresses]**」標籤。
 

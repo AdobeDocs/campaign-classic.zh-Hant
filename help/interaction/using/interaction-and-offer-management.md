@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: 互動與產品建議管理
+title: 開始互動
 description: 瞭解如何根據資格規則將最佳優惠方案傳送給您的聯絡人
 feature: Interaction, Offers
 exl-id: 62b8fdcd-8423-496c-8407-ab89a3a70721
@@ -22,14 +22,12 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77efa1dcdb82a478e93565e84099d568f6a5f5fe
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
 source-wordcount: '545'
 ht-degree: 2%
 ---
-# 互動與產品建議管理{#interaction-and-offer-management}
-
-
+# 開始互動{#interaction-and-offer-management}
 
 互動可讓您在與指定聯絡人（客戶或目標）互動期間即時回應，方法是將其設為單一或數個已調整的優惠方案。 例如，這些可以是簡單的通訊訊息、一或多個產品或服務的特別優惠方案。
 

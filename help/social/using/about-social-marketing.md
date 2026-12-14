@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: 關於社交行銷
+title: 整合社交媒體
 description: 瞭解如何使用Campaign透過Twitter與客戶互動
 feature: Social Marketing
 audience: social
@@ -23,12 +23,12 @@ subfeature_v2:
     internal-label: Twitter integration
   - id: c35aa8ae-39a1-5077-a11b-97cb512e4004
     internal-label: Social Marketing
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
-source-wordcount: '99'
-ht-degree: 15%
+source-wordcount: '101'
+ht-degree: 16%
 ---
-# 關於社交行銷{#about-social-marketing}
+# 整合社交媒體{#about-social-marketing}
 
 專為管理社交網路所設計的&#x200B;**管理社交網路** （社交行銷）應用程式可讓您透過X （先前稱為Twitter）與客戶和潛在客戶互動。
 

@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: 關於自訂收件者表格
+title: 使用自訂收件者表格
 description: 關於自訂收件者表格
 feature: Configuration, Custom Resources
 role: User, Developer
@@ -33,10 +33,10 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: fbec0d30371fa85a6a3097c79dc25eff5652fd1c
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
-source-wordcount: '374'
-ht-degree: 3%
+source-wordcount: '375'
+ht-degree: 4%
 ---
 
 # 使用自訂收件者表格{#about-custom-recipient-table}
