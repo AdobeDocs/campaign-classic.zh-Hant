@@ -122,7 +122,7 @@ Select **[!UICONTROL Merge selected lines...]**&#x200B;將啟動兩個收件者�
 
 ## 訂閱服務 {#subscribing-to-a-service}
 
-大多數情況下，收件者會透過專屬的登陸頁面訂閱電子報，如[本節](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}所述。 不過，篩選的收件者的設定檔可以手動訂閱服務（電子報或病毒式服務）。 操作步驟：
+大多數情況下，收件者會透過專屬的登陸頁面訂閱電子報，如[本節](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}所述。 不過，篩選的收件者的設定檔可以手動訂閱服務（電子報或病毒式服務）。 操作步驟：
 
 1. 選取您想要訂閱服務的收件者，然後按一下滑鼠右鍵。
 1. 選取 **[!UICONTROL Actions > Subscribe selection to a service]**。
@@ -152,4 +152,4 @@ Select **[!UICONTROL Merge selected lines...]**&#x200B;將啟動兩個收件者�
 
 >[!NOTE]
 >
->如需建立和設定資訊服務的詳細資訊，請參閱[本頁面](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}。
+>如需建立和設定資訊服務的詳細資訊，請參閱[本頁面](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}。
