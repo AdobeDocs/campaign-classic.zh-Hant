@@ -51,18 +51,18 @@ Adobe Campaign可讓您建立和管理電子報等資訊服務，並管理這些
 
 >[!TAB 服務與訂閱檔案]
 
-若要進一步瞭解服務與訂閱，請參閱[Campaign v8檔案](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target=_blank}。
+若要進一步瞭解服務與訂閱，請參閱[Campaign v8檔案](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target=_blank}。
 
 
-[![影像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}
+[![影像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}
 
 
 >[!TAB 訂閱與共用]
 
 在Campaign v8檔案&#x200B;**中瞭解如何管理服務、訂閱和共用您的傳遞**：
 
-* [管理訂閱](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}：建立和管理資訊服務並管理訂閱。
-* [病毒式行銷及社交行銷](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/viral-and-social-marketing){target="_blank"}：讓收件者與其網路共用您的傳遞，並追蹤共用。
+* [管理訂閱](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}：建立和管理資訊服務並管理訂閱。
+* [病毒式行銷及社交行銷](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/subscriptions-and-referrals/viral-and-social-marketing){target="_blank"}：讓收件者與其網路共用您的傳遞，並追蹤共用。
 
 
 >[!ENDTABS]

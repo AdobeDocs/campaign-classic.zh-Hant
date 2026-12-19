@@ -39,32 +39,32 @@ A/B測試可讓您將數個版本的傳遞傳送給母體樣本，然後將最�
 
 >[!TAB A/B測試檔案]
 
-若要深入瞭解A/B測試，請參閱[Campaign v8檔案](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/get-started-a-b-testing){target=_blank}。
+若要深入瞭解A/B測試，請參閱[Campaign v8檔案](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/a-b-testing/get-started-a-b-testing){target=_blank}。
 
 
-[![影像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/get-started-a-b-testing){target="_blank"}
+[![影像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/a-b-testing/get-started-a-b-testing){target="_blank"}
 
 
 >[!TAB A/B測試使用案例：準備]
 
 在Campaign v8檔案&#x200B;**中瞭解如何設定A/B測試及準備使用案例**：
 
-* [設定A/B測試](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/configuring-a-b-testing){target="_blank"}：設定A/B測試。
-* [關於此使用案例](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-use-case){target="_blank"}：透過目標定位工作流程比較兩個電子郵件傳遞內容。
-* [建立目標工作流程](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-targeting-workflow){target="_blank"}：使用案例的步驟1。
-* [設定母體樣本](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-population-samples){target="_blank"}：使用案例的步驟2。
-* [建立傳遞範本](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-delivery-templates){target="_blank"}：使用案例的步驟3。
+* [設定A/B測試](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/a-b-testing/configuring-a-b-testing){target="_blank"}：設定A/B測試。
+* [關於此使用案例](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-use-case){target="_blank"}：透過目標定位工作流程比較兩個電子郵件傳遞內容。
+* [建立目標工作流程](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-targeting-workflow){target="_blank"}：使用案例的步驟1。
+* [設定母體樣本](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-population-samples){target="_blank"}：使用案例的步驟2。
+* [建立傳遞範本](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-delivery-templates){target="_blank"}：使用案例的步驟3。
 
 
 >[!TAB A/B測試使用案例：傳送與結果]
 
 請參閱這些頁面以完成Campaign v8檔案&#x200B;**中的使用案例**：
 
-* [設定傳遞](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-configuring-deliveries){target="_blank"}：使用案例的步驟4。
-* [建立指令碼](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-script){target="_blank"}：使用案例的步驟5。
-* [定義最終傳遞](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-final-delivery){target="_blank"}：使用案例的步驟6。
-* [開始工作流程](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-start-workflow){target="_blank"}：使用案例的步驟7。
-* [分析結果](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-analyzing){target="_blank"}：使用案例的步驟8。
+* [設定傳遞](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-configuring-deliveries){target="_blank"}：使用案例的步驟4。
+* [建立指令碼](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-script){target="_blank"}：使用案例的步驟5。
+* [定義最終傳遞](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-final-delivery){target="_blank"}：使用案例的步驟6。
+* [開始工作流程](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-start-workflow){target="_blank"}：使用案例的步驟7。
+* [分析結果](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-analyzing){target="_blank"}：使用案例的步驟8。
 
 
 >[!ENDTABS]

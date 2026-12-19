@@ -318,11 +318,11 @@ ht-degree: 1%
  <tbody> 
   <tr> 
    <td> <span class="uicontrol">NcmResourcesDir</span> <br /> </td> 
-   <td> 在Adobe Campaign使用者端主控台中發佈的資源位置。 請參閱<a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/formatting" target="_blank">此節</a>.<br /> </td> 
+   <td> 在Adobe Campaign使用者端主控台中發佈的資源位置。 請參閱<a href="https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/content-management/formatting" target="_blank">此節</a>.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NcmResourcesDirPreview</span> <br /> </td> 
-   <td> 在Adobe Campaign使用者端主控台中預覽的資源位置。 請參閱<a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/formatting" target="_blank">此節</a>.<br /> </td> 
+   <td> 在Adobe Campaign使用者端主控台中預覽的資源位置。 請參閱<a href="https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/content-management/formatting" target="_blank">此節</a>.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsDelivery_DefaultIgnoredImage</span> <br /> </td> 
@@ -342,7 +342,7 @@ ht-degree: 1%
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NcmPublishingDir</span> <br /> </td> 
-   <td> 發行集的根資料夾。<br /> 如需HTML和文字內容產生的詳細資訊，請參閱<a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/using-a-content-template" target="_blank">本節</a>。<br /> </td> 
+   <td> 發行集的根資料夾。<br /> 如需HTML和文字內容產生的詳細資訊，請參閱<a href="https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/content-management/using-a-content-template" target="_blank">本節</a>。<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkImageUrl</span> <br /> </td> 

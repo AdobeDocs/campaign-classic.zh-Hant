@@ -49,8 +49,8 @@ ht-degree: 3%
 
 在Campaign v8檔案&#x200B;**中瞭解如何使用種子地址**：
 
-* [使用案例：依條件選取種子地址](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/using-seed-addresses/use-case-selecting-seed-addresses-on-criteria){target="_blank"}：根據特定選取條件選取種子地址。
-* [使用案例：設定欄位替代](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/using-seed-addresses/use-case-configuring-the-field-substitution){target="_blank"}：使用收件者清單中的值填入種子地址的空白欄位。
+* [使用案例：依條件選取種子地址](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/using-seed-addresses/use-case-selecting-seed-addresses-on-criteria){target="_blank"}：根據特定選取條件選取種子地址。
+* [使用案例：設定欄位替代](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/using-seed-addresses/use-case-configuring-the-field-substitution){target="_blank"}：使用收件者清單中的值填入種子地址的空白欄位。
 
 
 >[!ENDTABS]

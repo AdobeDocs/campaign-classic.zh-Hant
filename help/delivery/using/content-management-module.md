@@ -39,31 +39,31 @@ ht-degree: 1%
 
 >[!TAB 內容管理檔案]
 
-若要深入瞭解內容管理模組，請參閱[Campaign v8檔案](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/about-content-management){target=_blank}。
+若要深入瞭解內容管理模組，請參閱[Campaign v8檔案](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/content-management/about-content-management){target=_blank}。
 
 
-[![影像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/about-content-management){target="_blank"}
+[![影像](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/content-management/about-content-management){target="_blank"}
 
 
 >[!TAB 內容設計]
 
 在Campaign v8檔案&#x200B;**中瞭解如何設計內容**：
 
-* [內容管理員資源與原則](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/content-manager-resources-and-principles){target="_blank"}：模組的資源與原則。
-* [在Campaign中使用資料結構描述](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/data-schemas){target="_blank"}：建立內容的資料結構描述。
-* [輸入表單](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/input-forms){target="_blank"}：建立用來輸入內容的輸入表單。
-* [格式化](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/formatting){target="_blank"}：使用JavaScript範本和XSL樣式表格式化內容。
-* [擴充內容](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/enriching-content){target="_blank"}：使用查詢和連結的資料表擴充內容。
+* [內容管理員資源與原則](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/content-management/content-manager-resources-and-principles){target="_blank"}：模組的資源與原則。
+* [在Campaign中使用資料結構描述](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/content-management/data-schemas){target="_blank"}：建立內容的資料結構描述。
+* [輸入表單](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/content-management/input-forms){target="_blank"}：建立用來輸入內容的輸入表單。
+* [格式化](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/content-management/formatting){target="_blank"}：使用JavaScript範本和XSL樣式表格式化內容。
+* [擴充內容](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/content-management/enriching-content){target="_blank"}：使用查詢和連結的資料表擴充內容。
 
 
 >[!TAB 內容出版物]
 
 在Campaign v8檔案&#x200B;**中瞭解如何發佈及使用內容**：
 
-* [出版物範本](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/publication-templates){target="_blank"}：建立出版物範本。
-* [使用內容範本](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/using-a-content-template){target="_blank"}：從內容範本建立傳遞。
-* [使用案例：建立內容管理](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/use-case-creating-content-management){target="_blank"}：從內容分析到其傳遞建立內容管理。
-* [透過工作流程自動化](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/automating-via-workflows){target="_blank"}：透過工作流程自動化內容的建立、編輯和發佈。
+* [出版物範本](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/content-management/publication-templates){target="_blank"}：建立出版物範本。
+* [使用內容範本](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/content-management/using-a-content-template){target="_blank"}：從內容範本建立傳遞。
+* [使用案例：建立內容管理](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/content-management/use-case-creating-content-management){target="_blank"}：從內容分析到其傳遞建立內容管理。
+* [透過工作流程自動化](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/content-management/automating-via-workflows){target="_blank"}：透過工作流程自動化內容的建立、編輯和發佈。
 
 
 >[!ENDTABS]

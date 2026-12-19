@@ -158,7 +158,7 @@ ht-degree: 8%
   </tr> 
   <tr> 
    <td> 內容管理員<br /> </td> 
-   <td> 建立週期性電子報或網站，然後驗證並發佈您的訊息。 <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/about-content-management" target="_blank">深入瞭解</a> <br /> </td> 
+   <td> 建立週期性電子報或網站，然後驗證並發佈您的訊息。 <a href="https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/send/content-management/about-content-management" target="_blank">深入瞭解</a> <br /> </td> 
    <td> </td>
   </tr> 
   <tr> 
